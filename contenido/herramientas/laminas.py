@@ -11,6 +11,15 @@ Cada lámina:
   hora     : solo diario, ej. "11 am" o "día 1"
   zona     : dónde va el texto: "arriba", "centro" o "abajo" (elige el espacio vacío de la foto)
   flecha   : opcional {"texto": "dato", "a": [x, y]}  x,y entre 0 y 1 = punto de la foto al que apunta
+
+ESTILO REFERENCIA (el que prefiere Nathaly): tipo "libre" + "bloques", mezclando tamaños y estilos.
+  degradado: "arriba" / "abajo" (sombra suave detrás del texto) · oscurecer: true (portadas)
+  bloques: [{"texto": "...", "fuente": "oswald" (condensada, títulos) o "arimo" (tipo Helvetica, textos),
+             "tam": px, "x": 0-1, "y": 0-1 o "sigue" (debajo del bloque anterior), "ancho": 0-1,
+             "align": left/right/center/justify, "bold": true, "italic": true, "mayus": true}]
+  Dentro del texto: **negrita**, *cursiva*, __subrayado__ y \n para salto de línea.
+  Receta: 1 frase grande en Oswald bold MAYÚSCULAS + 1-2 frases chicas en Oswald minúscula repartidas
+  + bloque en Arimo justificado con preguntas en *CURSIVA MAYÚSCULA* y palabras clave en **negrita** o __subrayadas__.
 """
 import io, json, os, sys, urllib.request
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps, ImageEnhance
@@ -98,14 +107,97 @@ def flecha(base, desde, hasta, ancho=5):
         d.line([(x2, y2), (x2 - 34 * math.cos(ang + s), y2 - 34 * math.sin(ang + s))], fill="white", width=ancho)
 
 
+
+# ---------- texto enriquecido estilo referencia (rochihp / vlog) ----------
+import re
+_TOK = re.compile(r"(\*\*.+?\*\*|__.+?__|\*.+?\*)")
+
+
+def _fuente_estilo(familia, tam, bold=False, italic=False):
+    if familia == "oswald":
+        return fuente("Oswald.ttf", tam, 700 if bold else 500)
+    nombre = "Arimo-Italic.ttf" if italic else "Arimo.ttf"
+    return fuente(nombre, tam, 700 if bold else 400)
+
+
+def _runs(texto):
+    """'hola **negrita** y __subrayado__ *cursiva*' -> [(palabra, bold, italic, underline)]"""
+    out = []
+    for parte in _TOK.split(texto):
+        if not parte:
+            continue
+        b = i = u = False
+        if parte.startswith("**") and parte.endswith("**"):
+            parte, b = parte[2:-2], True
+        elif parte.startswith("__") and parte.endswith("__"):
+            parte, u = parte[2:-2], True
+        elif parte.startswith("*") and parte.endswith("*"):
+            parte, i = parte[1:-1], True
+        for w in parte.split(" "):
+            if w:
+                out.append((w, b, i, u))
+    return out
+
+
+def bloque(base, bl):
+    """Dibuja un bloque de texto: x, y, ancho en fracción (0-1); tam en px; align left/right/center/justify."""
+    d = ImageDraw.Draw(base)
+    fam = bl.get("fuente", "arimo")
+    tam = int(bl.get("tam", 40))
+    x0, y0 = int(bl.get("x", 0.07) * W), int(bl.get("y", 0.1) * H)
+    ancho = int(bl.get("ancho", 0.86) * W)
+    align = bl.get("align", "left")
+    lh = int(tam * bl.get("interlineado", 1.18))
+    texto = bl["texto"].upper() if bl.get("mayus") else bl["texto"]
+    lineas_total = []
+    for parrafo in texto.split("\n"):
+        palabras = _runs(parrafo)
+        linea, w_linea = [], 0
+        for (w, b, i, u) in palabras:
+            f = _fuente_estilo(fam, tam, b or bl.get("bold", False), i or bl.get("italic", False))
+            ww = d.textlength(w, font=f)
+            esp = 0 if w[0] in ",.;:)!?" else d.textlength(" ", font=f)
+            if linea and w_linea + esp + ww > ancho:
+                lineas_total.append((linea, False))
+                linea, w_linea = [], 0
+            linea.append((w, f, u, ww, esp))
+            w_linea += (esp if len(linea) > 1 else 0) + ww
+        lineas_total.append((linea, True))
+    y = y0
+    for linea, ultima in lineas_total:
+        if not linea:
+            y += lh
+            continue
+        tot = sum(t[3] for t in linea)
+        esp_nat = sum(t[4] for t in linea[1:])
+        if align == "justify" and not ultima and len(linea) > 1:
+            gap = (ancho - tot) / (len(linea) - 1)
+            x = x0
+        else:
+            gap = None
+            ancho_l = tot + esp_nat
+            x = x0 if align in ("left", "justify") else (x0 + ancho - ancho_l if align == "right" else x0 + (ancho - ancho_l) / 2)
+        for k, (w, f, u, ww, esp) in enumerate(linea):
+            if k:
+                x += gap if gap is not None else esp
+            texto_sombra(base, (int(x), y), w, f)
+            if u:
+                yy = y + int(tam * 1.02)
+                d.line([(x, yy), (x + ww + (gap or esp) * (0 if k == len(linea) - 1 else 1), yy)], fill="white", width=max(2, tam // 18))
+            x += ww
+        y += lh
+    return y + int(tam * (0.25 if fam == 'oswald' else 0.05))
+
+
 def lamina(sp):
     im = abrir(sp["foto"])
     tipo = sp.get("tipo", "susurro")
-    if tipo == "portada":
+    if tipo == "portada" or sp.get("oscurecer"):
         im = oscurecer(im, 0.82)
     base = im.convert("RGBA")
     zona = sp.get("zona", "centro")
-    if tipo in ("diario", "susurro"):
+    if tipo in ("diario", "susurro") or sp.get("degradado"):
+        zona = sp.get("degradado", zona)
         # degradado oscuro suave detrás del texto para que se lea sobre cualquier foto
         g = Image.new("L", (1, H), 0)
         for yy in range(H):
@@ -122,10 +214,10 @@ def lamina(sp):
     d = ImageDraw.Draw(base)
 
     if tipo == "portada":
-        f = fuente("Anton-Regular.ttf", 150)
+        f = fuente("Oswald.ttf", 150, 700)
         lineas = envolver(d, sp.get("titulo", "").upper(), f, W - 160)
         while len(lineas) > 5 and f.size > 90:
-            f = fuente("Anton-Regular.ttf", f.size - 10)
+            f = fuente("Oswald.ttf", f.size - 10, 700)
             lineas = envolver(d, sp["titulo"].upper(), f, W - 160)
         lh = int(f.size * 1.05)
         alto = lh * len(lineas) + (70 if sp.get("sub") else 0)
@@ -137,7 +229,7 @@ def lamina(sp):
             texto_sombra(base, (W // 2, y + 25), sp["sub"], fuente("Inter.ttf", 34, 400), ancla="ma")
 
     elif tipo == "susurro":
-        f = fuente("Inter.ttf", 40, 400)
+        f = fuente("Arimo.ttf", 40, 400)
         lineas = envolver(d, sp.get("texto", "").lower(), f, W - 260)
         lh = 54
         y = y_zona(zona, lh * len(lineas))
@@ -152,7 +244,7 @@ def lamina(sp):
             texto_sombra(base, (x0, y), sp["hora"], fuente("Inter.ttf", 44, 700))
             y += 70
         if sp.get("titulo"):
-            ft = fuente("Anton-Regular.ttf", 92)
+            ft = fuente("Oswald.ttf", 92, 700)
             for ln in envolver(d, sp["titulo"].upper(), ft, W - 160):
                 texto_sombra(base, (x0, y), ln, ft)
                 y += 100
@@ -163,6 +255,13 @@ def lamina(sp):
                 texto_sombra(base, (x0, y), ln, fx)
                 y += 54
         y_fin = y
+
+    ultimo = None
+    for bl in sp.get("bloques", []):
+        bl = dict(bl)
+        if bl.get("y") == "sigue" and ultimo is not None:
+            bl["y"] = (ultimo + bl.get("separacion", 12)) / H
+        ultimo = bloque(base, bl)
 
     fl = sp.get("flecha")
     if fl:
