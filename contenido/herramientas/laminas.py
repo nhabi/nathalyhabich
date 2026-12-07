@@ -6,12 +6,25 @@ contenido/herramientas/ejemplos-estilo/helpers.py (atajos T, S, P, N, A, B, G, C
 PAGINA_GRANDE, PAGINA_NOTAS). Léelos antes de escribir un spec nuevo y copia su forma de trabajar.
 
 ESTILO APROBADO
-  Violeta #3D3183 como color principal (cajas/franjas violeta, globos violeta). Amarillo #FDBA4D
-  para páginas de texto sobre violeta y para el resaltado de la tarjeta de Notas. Rubor #FABBAF como
-  fondo de páginas de texto claras. Rosa solo como acento puntual (tachado). Jost negrita + Jost fina,
+  SOLO TRES COLORES (decisión de Nathaly, 07/12): violeta #3D3183, fucsia "rosa" #EE3F75 y blanco.
+  Nunca rubor, amarillo, coral, crema ni grises como fondo o texto. Páginas sin foto: fondo violeta
+  (texto blanco, acentos fucsia) o blanco (texto violeta, acentos fucsia). Resaltado de Notas en fucsia
+  con texto blanco (color_texto "blanco"). Jost negrita + Jost fina,
   letra a mano (Caveat) SIN sombra: blanca sobre zonas oscuras, violeta sobre zonas claras
   (color "auto" lo elige midiendo la foto; si queda dudoso, ponlo a mano o mueve la nota a una
   zona limpia). Nunca sombras ni halos en la letra a mano.
+
+PÁGINAS CREADAS APROBADAS (solo estas 5; ejemplo en ejemplos-estilo/paginas-aprobadas.json):
+  1. Ficha con pinza: fondo blanco, ficha rayada (papel "ficha", kraft "rosa") con frase en Bitter cursiva,
+     título arriba con franja violeta y bloque alineado a la derecha con palabras en fucsia.
+  2. Hoja con cinta sobre una foto: papel "cinta" blanco, primera palabra fucsia fina y el resto violeta negrita.
+  3. Carpeta con pestañas sobre foto desenfocada: papel "carpeta" violeta, título blanco en mayúsculas,
+     globo blanco con letra a mano y botón "DESLIZA →" en franja fucsia. Para portadas de proceso.
+  4. Foto oscurecida (0.45, SIN grano) con texto blanco grande centrado, palabra subrayada y destellos fucsia.
+  5. Tarjeta de Notas sobre fondo violeta o sobre foto desenfocada y oscurecida (nunca sobre fondo blanco),
+     resaltado fucsia con texto blanco.
+  NO usar: hoja doblada, portapapeles, fondo de color con foto recortada, papel + foto, nota a mano con
+  cinta, página violeta con estrellas, fondos rubor o amarillo, grano en fotos.
 
 spec.json = {"slug": "2026-12-08-mcdr", "laminas": [ {...} ]}
 Cada lámina:
@@ -298,6 +311,13 @@ def el_garabato(base, e):
         rx, ry = e.get("rx", 0.15) * W, e.get("ry", 0.08) * H
         pts = [(x + rx * (1 + 0.06 * u) * math.cos(u * 2 * math.pi * 1.12 - 0.4), y + ry * (1 + 0.05 * u) * math.sin(u * 2 * math.pi * 1.12 - 0.4)) for u in [i / 60 for i in range(61)]]
         d.line(pts, fill=col, width=a, joint="curve")
+    elif k == "destello":
+        pts = []
+        for i in range(8):
+            r = t if i % 2 == 0 else t * 0.28
+            a2 = i * math.pi / 4
+            pts.append((x + r * math.sin(a2), y - r * math.cos(a2)))
+        d.polygon(pts, fill=col)
     elif k == "estrella5":
         pts = [(x + (t if i % 2 == 0 else t * 0.45) * math.sin(i * math.pi / 5), y - (t if i % 2 == 0 else t * 0.45) * math.cos(i * math.pi / 5)) for i in range(10)]
         d.polygon(pts, fill=col)
@@ -330,6 +350,105 @@ def el_garabato(base, e):
         d.line([(x + (x2 - x) * 0.15, y + 14), (x2 - (x2 - x) * 0.1, y + 10)], fill=col, width=max(2, a - 2))
 
 
+
+def _sombra(base, capa, off=(10, 18), blur=18, alpha=110):
+    a = capa.split()[3].point(lambda v: int(v * alpha / 255))
+    sh = Image.new("RGBA", (W, H), (0, 0, 0, 0)); sh.putalpha(a)
+    sh = Image.composite(Image.new("RGBA", (W, H), (20, 15, 30, 255)), Image.new("RGBA", (W, H), (0, 0, 0, 0)), sh)
+    sh = sh.filter(ImageFilter.GaussianBlur(blur))
+    base.alpha_composite(sh, dest=off)
+
+
+def _clip_metal(dc, cx, top, w):
+    """pinza tipo binder clip: cuerpo negro con brillo y asas de alambre plateado"""
+    h = w * 0.42
+    for k, dx in ((0, -0.28), (1, 0.28)):
+        x0 = cx + dx * w
+        dc.line([(x0, top + h * 0.35), (x0 + (-1 if dx < 0 else 1) * w * 0.05, top - h * 0.55), (x0 + (-1 if dx < 0 else 1) * w * 0.12, top - h * 0.55)], fill=(190, 190, 196, 255), width=7, joint="curve")
+    body = [(cx - w / 2, top + h), (cx - w / 2 + w * 0.08, top + h * 0.25), (cx + w / 2 - w * 0.08, top + h * 0.25), (cx + w / 2, top + h)]
+    dc.polygon(body, fill=(38, 38, 44, 255))
+    dc.line([(cx - w / 2 + w * 0.1, top + h * 0.38), (cx + w / 2 - w * 0.1, top + h * 0.38)], fill=(110, 110, 120, 255), width=4)
+    dc.rectangle([cx - w / 2, top + h - 8, cx + w / 2, top + h + 2], fill=(25, 25, 30, 255))
+
+
+def el_mini(base, e):
+    """foto chica tipo polaroid/recorte encima de la lámina"""
+    w = int(e.get("ancho", 0.3) * W); h = int(e["alto"] * H) if e.get("alto") else int(w * 1.25)
+    im = ImageOps.fit(abrir(e["foto"], e.get("foco")).convert("RGB"), (w, h), Image.LANCZOS, centering=tuple(e.get("foco_mini", (0.5, 0.5))))
+    if e.get("oscurecer"):
+        im = ImageEnhance.Brightness(im).enhance(e["oscurecer"])
+    b = e.get("borde", 14)
+    capa = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    x, y = int(e["x"] * W), int(e["y"] * H)
+    if b:
+        ImageDraw.Draw(capa).rectangle([x - b, y - b, x + w + b, y + h + b], fill=(255, 255, 255, 255))
+    capa.paste(im, (x, y))
+    capa = capa.rotate(e.get("giro", 0), center=(x + w / 2, y + h / 2), resample=Image.BICUBIC)
+    if e.get("sombra", True):
+        _sombra(base, capa, off=(6, 10), blur=10, alpha=90)
+    base.alpha_composite(capa)
+    return y + h
+
+
+def el_papel(base, e):
+    """objetos de papel encima de la foto: ficha (rayada con pinza y papel kraft rasgado), cinta (hoja con cinta),
+    doblada (hoja con pliegues), carpeta (con pestañas), portapapeles (tabla con pinza negra)"""
+    x, y = int(e["x"] * W), int(e["y"] * H)
+    w, h = int(e.get("ancho", 0.7) * W), int(e.get("alto", 0.45) * H)
+    est = e.get("estilo", "cinta")
+    capa = Image.new("RGBA", (W, H), (0, 0, 0, 0)); dc = ImageDraw.Draw(capa)
+    papel = c(e.get("color", "#FBFAF6"))
+    if est == "ficha":
+        import random
+        rnd = random.Random(3)
+        pts = [(x - 40, y + 30), (x + w + 30, y - 10), (x + w + 50, y + h * 0.7)]
+        bx = x + w + 50
+        while bx > x - 50:
+            pts.append((bx, y + h + 40 + rnd.randint(-14, 14))); bx -= 18
+        pts.append((x - 50, y + h * 0.9))
+        dc.polygon(pts, fill=c(e.get("kraft", "#D9C7A6")))
+        dc.rectangle([x, y, x + w, y + h], fill=papel)
+        for ly in range(y + 70, y + h - 10, 56):
+            dc.line([(x, ly), (x + w, ly)], fill=(170, 190, 210, 255), width=2)
+        dc.line([(x + 70, y), (x + 70, y + h)], fill=c("rubor"), width=3)
+        _clip_metal(dc, x + w / 2, y - w * 0.1, w * 0.3)
+    elif est == "liso":
+        dc.rectangle([x, y, x + w, y + h], fill=papel)
+    elif est == "cinta":
+        dc.rectangle([x, y, x + w, y + h], fill=papel)
+        tw, th = w * 0.38, 64
+        tx, ty = x + w / 2 - tw / 2, y - th / 2
+        tpts = [(tx, ty + 4), (tx + tw, ty), (tx + tw - 6, ty + th / 2), (tx + tw, ty + th), (tx + 4, ty + th + 4), (tx + 8, ty + th / 2)]
+        dc.polygon(tpts, fill=(235, 232, 225, 200))
+    elif est == "doblada":
+        dc.rectangle([x, y, x + w, y + h], fill=papel)
+        pl = Image.new("RGBA", (W, H), (0, 0, 0, 0)); dp = ImageDraw.Draw(pl)
+        for k in (1, 2):
+            fy = y + h * k / 3
+            dp.line([(x, fy), (x + w, fy)], fill=(0, 0, 0, 14), width=2); dp.line([(x, fy + 2), (x + w, fy + 2)], fill=(255, 255, 255, 120), width=2)
+        fx = x + w / 2
+        dp.line([(fx, y), (fx, y + h)], fill=(0, 0, 0, 12), width=2); dp.line([(fx + 2, y), (fx + 2, y + h)], fill=(255, 255, 255, 110), width=2)
+        capa.alpha_composite(pl)
+    elif est == "carpeta":
+        tabs = e.get("pestanas", [])
+        n = max(1, len(tabs)); tw = w / n; tab_h = 70
+        fp = fuente("jost", 30, 500)
+        for i, t in enumerate(tabs):
+            tx = x + i * tw
+            dc.rounded_rectangle([tx + 6, y - tab_h, tx + tw - 6, y + 20], 18, fill=papel)
+            dc.text((tx + tw / 2, y - tab_h / 2), t, font=fp, fill=c(e.get("color_pestana", "blanco")), anchor="mm")
+        dc.rounded_rectangle([x, y, x + w, y + h], 16, fill=papel)
+    elif est == "portapapeles":
+        dc.rounded_rectangle([x, y, x + w, y + h], 34, fill=c(e.get("tabla", "#EFE6D8")))
+        dc.rectangle([x + 34, y + 70, x + w - 34, y + h - 34], fill=papel)
+        cw = w * 0.42; cx = x + w / 2
+        dc.rounded_rectangle([cx - cw / 2, y - 30, cx + cw / 2, y + 70], 14, fill=(30, 30, 34, 255))
+        dc.rounded_rectangle([cx - cw * 0.3, y - 52, cx + cw * 0.3, y - 10], 20, outline=(30, 30, 34, 255), width=10)
+    capa = capa.rotate(e.get("giro", 0), center=(x + w / 2, y + h / 2), resample=Image.BICUBIC)
+    _sombra(base, capa)
+    base.alpha_composite(capa)
+    return y + h
+
 def el_notas(base, e):
     """tarjeta tipo app de Notas del celular con texto mono resaltado"""
     x, y = int(e.get("x", 0.08) * W), int(e["y"] * H)
@@ -353,13 +472,13 @@ def el_notas(base, e):
     dc.rounded_rectangle([x, y, x + w, y + h], 26, fill=(255, 255, 255, 235))
     dc.text((x + 36, y + 34), "‹ Notas", font=fh, fill=c("negro"))
     dc.text((x + w - 90, y + 26), "•••", font=fh, fill=c("negro"))
-    hl = c(e.get("resaltado", "amarillo"))
+    hl = c(e.get("resaltado", "rosa"))
     for i, ln in enumerate(lineas):
         ty = y + 110 + i * lh
         if ln:
             tw = dc.textlength(ln, font=fm)
             dc.rectangle([x + 40, ty - 4, x + 52 + tw, ty + fm.size + 8], fill=hl)
-            dc.text((x + 46, ty), ln, font=fm, fill=c("negro"))
+            dc.text((x + 46, ty), ln, font=fm, fill=c(e.get("color_texto", "negro")))
     capa = capa.rotate(e.get("giro", 0), center=(x + w / 2, y + h / 2), resample=Image.BICUBIC)
     base.alpha_composite(capa)
     return y + h
@@ -402,7 +521,7 @@ def lamina(sp):
         e = dict(e)
         if e.get("y") == "sigue":
             e["y"] = ((ultimo or 0) + e.get("separacion", 10)) / H
-        fn = {"texto": el_texto, "nota": el_nota, "flecha": el_flecha, "pildoras": el_pildoras, "firma": el_firma, "burbuja": el_burbuja, "garabato": el_garabato, "notas": el_notas, "columnas": el_columnas}[e["t"]]
+        fn = {"texto": el_texto, "nota": el_nota, "flecha": el_flecha, "pildoras": el_pildoras, "firma": el_firma, "burbuja": el_burbuja, "garabato": el_garabato, "notas": el_notas, "columnas": el_columnas, "papel": el_papel, "mini": el_mini}[e["t"]]
         r = fn(base, e)
         if r is not None:
             ultimo = r

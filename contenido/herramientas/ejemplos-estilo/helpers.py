@@ -41,10 +41,10 @@ def NUM(n, x, y, tam=70): return S(f"**{n}**", x, y, tam, giro=-4, peso=700)
 def COLS(items, y=0.87, color="blanco", tam=36): return {"t": "columnas", "items": items, "y": y, "tam": tam, "color": color}
 def fotos(slug): return [l["foto"] for l in base(slug)["laminas"]]
 def guardar(slug, lam): json.dump({"slug": slug, "laminas": lam}, open(slug + ".json", "w"), ensure_ascii=False, indent=1)
-def ESTRELLAS(col="amarillo"):
+def ESTRELLAS(col="rosa"):
     return [G("estrella5", 0.2, 0.1, 50, color=col), G("estrella5", 0.86, 0.18, 36, color=col), G("estrella5", 0.1, 0.86, 34, color=col), G("estrella5", 0.84, 0.9, 56, color=col)]
-def PAGINA_GRANDE(t, sub, y=0.24, tam=120, fondo="violeta", col="amarillo", extra=()):
-    return {"fondo": fondo, "grano": 0.07, "elementos": ESTRELLAS(col) + [T(t, 0.05, y, tam, color=col, align="center", ancho=0.9),
+def PAGINA_GRANDE(t, sub, y=0.24, tam=120, fondo="violeta", col="blanco", extra=()):
+    return {"fondo": fondo, "grano": 0.07, "elementos": ESTRELLAS("rosa") + [T(t, 0.05, y, tam, color=col, align="center", ancho=0.9),
         {"t": "texto", "texto": f"*{sub}*", "fuente": "jost", "peso": 400, "tam": 44, "x": 0.08, "y": "sigue", "align": "center", "ancho": 0.84, "color": col, "separacion": 30}] + list(extra)}
 def PAGINA_NOTAS(titulo, nota, notas, fondo="violeta", col="blanco", tam=40):
     return {"fondo": fondo, "grano": 0.06, "elementos": [N(nota, 0.08, 0.1, 64, -4, color=col), T(titulo, 0.07, "sigue", 96, color=col, sep=6),
