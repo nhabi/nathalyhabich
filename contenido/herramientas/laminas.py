@@ -1,33 +1,43 @@
 """Láminas de carrusel 1080x1350 con el estilo de marca de Nathaly Habich ("Diseño para cámara").
 
 Uso:  python3 laminas.py spec.json carpeta_salida
+Ejemplos aprobados por Nathaly (07/12/2026): contenido/herramientas/ejemplos-estilo/*.json y
+contenido/herramientas/ejemplos-estilo/helpers.py (atajos T, S, P, N, A, B, G, C, L, NUM, COLS,
+PAGINA_GRANDE, PAGINA_NOTAS). Léelos antes de escribir un spec nuevo y copia su forma de trabajar.
 
-MARCA
-  Colores: violeta #3D3183 (principal, el del logo), rosa #EE3F75 (acento), amarillo #FDBA4D,
-           coral #F47854, rubor #FABBAF, blanco. Se pueden usar por nombre: violeta, rosa, amarillo,
-           coral, rubor, blanco, negro.
-  Letras:  Jost (la de la web y del logo) en negrita y en fina, mezcladas; script a mano (Caveat)
-           para notas, como el "Habich" del logo. Firma: DISEÑO PARA CÁMARA en mayúsculas espaciadas
-           con una línea debajo, como el logo.
+ESTILO APROBADO
+  Violeta #3D3183 como color principal (cajas/franjas violeta, globos violeta). Amarillo #FDBA4D
+  para páginas de texto sobre violeta y para el resaltado de la tarjeta de Notas. Rubor #FABBAF como
+  fondo de páginas de texto claras. Rosa solo como acento puntual (tachado). Jost negrita + Jost fina,
+  letra a mano (Caveat) SIN sombra: blanca sobre zonas oscuras, violeta sobre zonas claras
+  (color "auto" lo elige midiendo la foto; si queda dudoso, ponlo a mano o mueve la nota a una
+  zona limpia). Nunca sombras ni halos en la letra a mano.
 
 spec.json = {"slug": "2026-12-08-mcdr", "laminas": [ {...} ]}
 Cada lámina:
-  foto       URL https o ruta local
-  foco       [x, y] entre 0 y 1: qué punto de la foto debe quedar dentro del recorte 4:5 (por defecto centro)
-  oscurecer  número 0-1 (0.8 = oscurece 20 %) · degradado "arriba" | "abajo" (oscuro, para texto blanco) | "claro-arriba" | "claro-abajo" (blanco, para texto violeta en renders claros) | "ninguno"
+  foto       URL https o ruta local          · o en su lugar  fondo  "violeta" | "rubor" | "#hex"
+  grano      0-0.1 textura de grano (páginas sin foto) · desenfoque  radio px para desenfocar la foto
+  foco       [x, y] 0-1: qué punto de la foto queda dentro del recorte 4:5
+  oscurecer  0-1 · degradado "arriba" | "abajo" (oscuro) | "claro-arriba" | "claro-abajo" | "ninguno"
   elementos  lista, se dibujan en orden:
-    {"t": "texto", "texto": "...", "fuente": "jost" | "script", "peso": 300-900, "tam": px,
-     "x": 0-1, "y": 0-1 o "sigue", "ancho": 0-1, "align": left|center|right|justify,
-     "color": "blanco", "caja": "rosa" (fondo de color detrás de cada línea, como resaltador),
-     "mayus": true, "espaciado": px entre letras, "interlineado": 1.1}
-       En el texto: **negrita**, *cursiva*, __subrayado__, ~~tachado a mano~~, \\n salto de línea.
-    {"t": "nota", "texto": "...", "x", "y", "tam": 60, "color": "blanco", "giro": -6}  nota a mano
-    {"t": "flecha", "desde": [x, y], "hasta": [x, y], "color": "blanco"}             flecha a mano
-    {"t": "pildoras", "items": ["...", "..."], "x", "y", "ancho": 0.6}                 lista tipo check
-    {"t": "firma", "x", "y", "color": "blanco"}                                        DISEÑO PARA CÁMARA
+    {"t": "texto", "texto", "fuente": "jost"|"script"|"bitter", "peso", "tam", "x", "y" (0-1 o "sigue"),
+     "separacion": px tras el anterior, "ancho", "align", "color", "caja": "violeta" (franja detrás de
+     cada línea), "giro": grados (franjas inclinadas, p. ej. siguiendo una rampa), "interlineado"}
+       En el texto: **negrita**, *cursiva*, __subrayado__, ~~tachado a mano~~, \\n salto de línea
+       (en títulos de varias líneas pon ** en cada línea).
+    {"t": "nota", "texto", "x", "y", "tam", "giro", "color": "auto"}       nota a mano sin sombra
+    {"t": "flecha", "desde": [x, y], "hasta": [x, y], "color": "auto"}     SIEMPRE apuntando a algo real de la foto
+    {"t": "burbuja", "texto", "x", "y", "tam", "giro", "cola": 0-1, "cola_arriba": bool,
+     "color": "violeta", "color_texto": "blanco", "contorno": bool, "fuente": "jost", "italic": true}
+    {"t": "garabato", "forma": "circulo" (rx, ry) | "subrayado" (x2) | "onda" (x2) | "brillo" | "rayas"
+     | "corazon" | "carita" | "estrella" | "estrella5" (rellena), "x", "y", "tam", "color": "auto"}
+    {"t": "notas", "texto", "x", "y", "ancho", "tam", "giro", "resaltado": "amarillo"}  tarjeta tipo app Notas
+    {"t": "columnas", "items": ["*dato*\\nlínea", ...], "y", "tam", "color"}         2-3 datos chicos al pie
+    {"t": "pildoras", "items": [...], "x", "y", "ancho"}   checklist, solo cuando la lámina explica pasos
+    {"t": "firma", "x", "y", "color"}                       DISEÑO PARA CÁMARA
 """
 import io, json, math, os, re, sys, urllib.request
-from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont, ImageOps
+from PIL import ImageStat, Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont, ImageOps
 
 W, H = 1080, 1350
 F = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fuentes")
@@ -40,7 +50,9 @@ def c(v):
 
 
 def fuente(fam, tam, peso=400, italic=False):
-    nombre = {"jost": "Jost-Italic.ttf" if italic else "Jost.ttf", "script": "Caveat.ttf"}.get(fam, "Jost.ttf")
+    nombre = {"jost": "Jost-Italic.ttf" if italic else "Jost.ttf", "script": "Caveat.ttf",
+              "arimo": "Arimo-Italic.ttf" if italic else "Arimo.ttf",
+              "bitter": "Bitter-Italic.ttf" if italic else "Bitter.ttf"}.get(fam, "Jost.ttf")
     f = ImageFont.truetype(os.path.join(F, nombre), int(tam))
     try:
         f.set_variation_by_axes([peso if fam != "script" else min(700, max(400, peso))])
@@ -125,6 +137,13 @@ def dibujar_palabra(base, x, y, s, f, color, esp, sombra=True):
 
 
 def el_texto(base, e):
+    if e.get("giro"):
+        e2 = dict(e); g = e2.pop("giro")
+        capa = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        r = el_texto(capa, e2)
+        capa = capa.rotate(g, center=(int(e["x"] * W), int(e["y"] * H)), resample=Image.BICUBIC)
+        base.alpha_composite(capa)
+        return r
     d = ImageDraw.Draw(base)
     fam, tam, peso = e.get("fuente", "jost"), int(e.get("tam", 44)), int(e.get("peso", 400))
     x0, y0 = int(e.get("x", 0.07) * W), int(e["y"] * H)
@@ -171,19 +190,30 @@ def el_texto(base, e):
     return y + int(tam * 0.2)
 
 
+def zona_clara(base, caja):
+    x1, y1, x2, y2 = [int(v) for v in caja]
+    x1, y1 = max(0, x1), max(0, y1); x2, y2 = min(W, max(x2, x1 + 2)), min(H, max(y2, y1 + 2))
+    reg = base.crop((x1, y1, x2, y2)).convert("L")
+    return ImageStat.Stat(reg).mean[0] > 140
+
+
 def el_nota(base, e):
     f = fuente("script", e.get("tam", 64), 700)
     capa = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     dc = ImageDraw.Draw(capa)
     x, y = int(e["x"] * W), int(e["y"] * H)
     lh = int(e.get("tam", 64) * 1.0)
-    for i, ln in enumerate(e["texto"].split("\n")):
-        dc.text((x, y + i * lh), ln, font=f, fill=c(e.get("color", "blanco")))
+    lineas = e["texto"].split("\n")
+    ancho = max(dc.textlength(ln, font=f) for ln in lineas)
+    col = e.get("color", "auto")
+    if col in ("auto", "blanco", "rosa"):
+        col = "violeta" if zona_clara(base, (x, y, x + ancho, y + lh * len(lineas))) else "blanco"
+    for i, ln in enumerate(lineas):
+        dc.text((x, y + i * lh), ln, font=f, fill=c(col))
     capa = capa.rotate(e.get("giro", -4), center=(x, y), resample=Image.BICUBIC)
-    sh = Image.new("RGBA", (W, H), (0, 0, 0, 0)); sh.putalpha(capa.split()[3].point(lambda v: int(v * 0.5)))
-    base.alpha_composite(Image.composite(Image.new("RGBA", (W, H), (0, 0, 0, 120)), Image.new("RGBA", (W, H), (0, 0, 0, 0)), sh).filter(ImageFilter.GaussianBlur(4)))
     base.alpha_composite(capa)
-    return y + lh * len(e["texto"].split("\n"))
+    e["_color"] = col
+    return y + lh * len(lineas)
 
 
 def el_flecha(base, e):
@@ -191,7 +221,10 @@ def el_flecha(base, e):
     (x1, y1), (x2, y2) = [(p[0] * W, p[1] * H) for p in (e["desde"], e["hasta"])]
     cx, cy = (x1 + x2) / 2 + (y2 - y1) * 0.3, (y1 + y2) / 2 - (x2 - x1) * 0.3
     pts = [((1 - t) ** 2 * x1 + 2 * (1 - t) * t * cx + t * t * x2, (1 - t) ** 2 * y1 + 2 * (1 - t) * t * cy + t * t * y2) for t in [i / 30 for i in range(31)]]
-    col = c(e.get("color", "blanco"))
+    col = e.get("color", "auto")
+    if col in ("auto", "blanco", "rosa"):
+        col = "violeta" if zona_clara(base, (min(x1, x2), min(y1, y2), max(x1, x2), max(y1, y2))) else "blanco"
+    col = c(col)
     d.line(pts, fill=col, width=6, joint="curve")
     a = math.atan2(y2 - pts[-4][1], x2 - pts[-4][0])
     for s in (-0.55, 0.55):
@@ -225,8 +258,140 @@ def el_firma(base, e):
     d.line([(x, y + f.size + 10), (x + w, y + f.size + 10)], fill=col, width=3)
 
 
+def el_burbuja(base, e):
+    """globo de diálogo poligonal (como la referencia CR3) con texto adentro"""
+    d = ImageDraw.Draw(base)
+    x, y = int(e["x"] * W), int(e["y"] * H)
+    f = fuente(e.get("fuente", "bitter"), e.get("tam", 40), e.get("peso", 500), e.get("italic", False))
+    tw = d.textlength(e["texto"], font=f)
+    w, h = tw + 80, f.size * 2.2
+    col = c(e.get("color", "violeta"))
+    k = e.get("cola", 0.5)
+    if e.get("cola_arriba"):
+        pts = [(x, y + 12), (x + w * (k - 0.07), y - 2), (x + w * (k + 0.02), y - 46), (x + w * (k + 0.1), y - 4), (x + w, y + 10),
+               (x + w + 8, y + h * 0.7), (x + w * 0.6, y + h + 4), (x + 10, y + h - 6)]
+    else:
+        pts = [(x, y + 12), (x + w * 0.55, y - 8), (x + w, y + 10), (x + w + 8, y + h * 0.7), (x + w * (k + 0.1), y + h + 4),
+               (x + w * k, y + h + 46), (x + w * (k - 0.07), y + h + 2), (x + 10, y + h - 6)]
+    capa = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    if e.get("contorno"):
+        ImageDraw.Draw(capa).line(pts + [pts[0]], fill=col, width=6, joint="curve")
+    else:
+        ImageDraw.Draw(capa).polygon(pts, fill=col)
+    capa = capa.rotate(e.get("giro", 8), center=(x + w / 2, y + h / 2), resample=Image.BICUBIC)
+    txt = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    ImageDraw.Draw(txt).text((x + w / 2, y + h / 2), e["texto"], font=f, fill=c(e.get("color_texto", "blanco")), anchor="mm")
+    txt = txt.rotate(e.get("giro", 8), center=(x + w / 2, y + h / 2), resample=Image.BICUBIC)
+    base.alpha_composite(capa); base.alpha_composite(txt)
+
+
+def el_garabato(base, e):
+    """trazos a mano: 'brillo' (rayitas), 'corazon', 'carita', 'subrayado' (curva bajo una palabra)"""
+    d = ImageDraw.Draw(base)
+    x, y, t = e["x"] * W, e["y"] * H, e.get("tam", 60)
+    col = e.get("color", "auto"); a = e.get("ancho", 5)
+    if col == "auto":
+        col = "violeta" if zona_clara(base, (x - t, y - t, x + t, y + t)) else "blanco"
+    col = c(col)
+    k = e["forma"]
+    if k == "circulo":
+        rx, ry = e.get("rx", 0.15) * W, e.get("ry", 0.08) * H
+        pts = [(x + rx * (1 + 0.06 * u) * math.cos(u * 2 * math.pi * 1.12 - 0.4), y + ry * (1 + 0.05 * u) * math.sin(u * 2 * math.pi * 1.12 - 0.4)) for u in [i / 60 for i in range(61)]]
+        d.line(pts, fill=col, width=a, joint="curve")
+    elif k == "estrella5":
+        pts = [(x + (t if i % 2 == 0 else t * 0.45) * math.sin(i * math.pi / 5), y - (t if i % 2 == 0 else t * 0.45) * math.cos(i * math.pi / 5)) for i in range(10)]
+        d.polygon(pts, fill=col)
+    elif k == "rayas":
+        for i in range(3):
+            d.line([(x + i * t * 0.35, y - i * t * 0.15), (x + i * t * 0.35 + t * 0.15, y - t * 0.55 - i * t * 0.15)], fill=col, width=a)
+    elif k == "onda":
+        x2 = e["x2"] * W
+        pts = [(x + (x2 - x) * u, y + math.sin(u * math.pi * 6) * t * 0.12) for u in [i / 80 for i in range(81)]]
+        d.line(pts, fill=col, width=a, joint="curve")
+    elif k == "estrella":
+        for ang in (0, 60, 120):
+            r = math.radians(ang)
+            d.line([(x - math.cos(r) * t / 2, y - math.sin(r) * t / 2), (x + math.cos(r) * t / 2, y + math.sin(r) * t / 2)], fill=col, width=a)
+    if k == "brillo":
+        for ang in (-60, -20, 20):
+            r = math.radians(ang - 90)
+            d.line([(x + math.cos(r) * t * 0.4, y + math.sin(r) * t * 0.4), (x + math.cos(r) * t, y + math.sin(r) * t)], fill=col, width=a)
+    elif k == "corazon":
+        pts = [(x + t * 16 * math.sin(u) ** 3 / 32, y - t * (13 * math.cos(u) - 5 * math.cos(2 * u) - 2 * math.cos(3 * u) - math.cos(4 * u)) / 32) for u in [i / 40 * 2 * math.pi for i in range(41)]]
+        d.line(pts, fill=col, width=a, joint="curve")
+    elif k == "carita":
+        d.arc([x - t / 2, y - t / 2, x + t / 2, y + t / 2], 20, 160, fill=col, width=a)
+        d.line([(x - t * 0.18, y - t * 0.45), (x - t * 0.2, y - t * 0.2)], fill=col, width=a)
+        d.line([(x + t * 0.18, y - t * 0.45), (x + t * 0.16, y - t * 0.2)], fill=col, width=a)
+    elif k == "subrayado":
+        x2 = e["x2"] * W
+        pts = [(x + (x2 - x) * u, y + math.sin(u * math.pi) * t * 0.12 - u * 6) for u in [i / 30 for i in range(31)]]
+        d.line(pts, fill=col, width=a, joint="curve")
+        d.line([(x + (x2 - x) * 0.15, y + 14), (x2 - (x2 - x) * 0.1, y + 10)], fill=col, width=max(2, a - 2))
+
+
+def el_notas(base, e):
+    """tarjeta tipo app de Notas del celular con texto mono resaltado"""
+    x, y = int(e.get("x", 0.08) * W), int(e["y"] * H)
+    w = int(e.get("ancho", 0.84) * W)
+    fm = ImageFont.truetype(os.path.join(F, "Mono.ttf"), e.get("tam", 34))
+    fh = fuente("jost", 38, 600)
+    d0 = ImageDraw.Draw(base)
+    lineas = []
+    for par in e["texto"].split("\n"):
+        cur = ""
+        for pal in par.split(" "):
+            prueba = (cur + " " + pal).strip()
+            if d0.textlength(prueba, font=fm) > w - 90 and cur:
+                lineas.append(cur); cur = pal
+            else:
+                cur = prueba
+        lineas.append(cur)
+    lh = int(fm.size * 1.45)
+    h = 110 + lh * len(lineas) + 40
+    capa = Image.new("RGBA", (W, H), (0, 0, 0, 0)); dc = ImageDraw.Draw(capa)
+    dc.rounded_rectangle([x, y, x + w, y + h], 26, fill=(255, 255, 255, 235))
+    dc.text((x + 36, y + 34), "‹ Notas", font=fh, fill=c("negro"))
+    dc.text((x + w - 90, y + 26), "•••", font=fh, fill=c("negro"))
+    hl = c(e.get("resaltado", "amarillo"))
+    for i, ln in enumerate(lineas):
+        ty = y + 110 + i * lh
+        if ln:
+            tw = dc.textlength(ln, font=fm)
+            dc.rectangle([x + 40, ty - 4, x + 52 + tw, ty + fm.size + 8], fill=hl)
+            dc.text((x + 46, ty), ln, font=fm, fill=c("negro"))
+    capa = capa.rotate(e.get("giro", 0), center=(x + w / 2, y + h / 2), resample=Image.BICUBIC)
+    base.alpha_composite(capa)
+    return y + h
+
+
+def el_columnas(base, e):
+    """2-3 textos chiquitos en columnas al pie (como la referencia de texto apilado)"""
+    d = ImageDraw.Draw(base)
+    items = e["items"]; n = len(items)
+    x0, x1, y = e.get("x", 0.06) * W, e.get("x2", 0.94) * W, int(e["y"] * H)
+    f = fuente("jost", e.get("tam", 30), 400)
+    fi = fuente("jost", e.get("tam", 30), 400, True)
+    col = c(e.get("color", "blanco"))
+    for i, it in enumerate(items):
+        cx = x0 + (x1 - x0) * (i + 0.5) / n
+        for j, ln in enumerate(it.split("\n")):
+            ff = fi if ln.startswith("*") else f
+            ln = ln.strip("*")
+            d.text((cx, y + j * f.size * 1.15), ln, font=ff, fill=col, anchor="ma")
+
+
 def lamina(sp):
-    im = abrir(sp["foto"], sp.get("foco"))
+    if sp.get("fondo"):
+        im = Image.new("RGB", (W, H), c(sp["fondo"]))
+    else:
+        im = abrir(sp["foto"], sp.get("foco"))
+    if sp.get("desenfoque"):
+        im = im.filter(ImageFilter.GaussianBlur(sp["desenfoque"]))
+    if sp.get("grano"):
+        import random
+        rnd = random.Random(7); g = Image.effect_noise((W, H), 40).convert("L")
+        im = Image.blend(im.convert("RGB"), Image.merge("RGB", (g, g, g)), sp["grano"])
     if sp.get("oscurecer"):
         im = ImageEnhance.Brightness(im).enhance(float(sp["oscurecer"]))
     base = im.convert("RGBA")
@@ -237,7 +402,7 @@ def lamina(sp):
         e = dict(e)
         if e.get("y") == "sigue":
             e["y"] = ((ultimo or 0) + e.get("separacion", 10)) / H
-        fn = {"texto": el_texto, "nota": el_nota, "flecha": el_flecha, "pildoras": el_pildoras, "firma": el_firma}[e["t"]]
+        fn = {"texto": el_texto, "nota": el_nota, "flecha": el_flecha, "pildoras": el_pildoras, "firma": el_firma, "burbuja": el_burbuja, "garabato": el_garabato, "notas": el_notas, "columnas": el_columnas}[e["t"]]
         r = fn(base, e)
         if r is not None:
             ultimo = r
@@ -249,7 +414,7 @@ def main(spec_path, salida):
     os.makedirs(salida, exist_ok=True)
     for i, l in enumerate(sp["laminas"], 1):
         ruta = os.path.join(salida, f"{sp['slug']}-{i:02d}.jpg")
-        lamina(l).save(ruta, quality=88, optimize=True, progressive=True)
+        lamina(l).save(ruta, quality=93, optimize=True, progressive=True)
         print(ruta)
 
 

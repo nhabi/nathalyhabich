@@ -1,0 +1,624 @@
+{
+ "slug": "2026-12-08-mcdr",
+ "laminas": [
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/mecaigoderisa-peru-2026/IMG_20260624_203403.webp",
+   "oscurecer": 0.78,
+   "degradado": "abajo",
+   "elementos": [
+    {
+     "t": "texto",
+     "texto": "lo que aprendí",
+     "fuente": "jost",
+     "peso": 300,
+     "tam": 118,
+     "x": 0.05,
+     "y": 0.05,
+     "color": "blanco",
+     "separacion": 0,
+     "ancho": 0.95,
+     "interlineado": 0.9
+    },
+    {
+     "t": "texto",
+     "texto": "haciendo",
+     "fuente": "jost",
+     "peso": 300,
+     "tam": 118,
+     "x": 0.32,
+     "y": "sigue",
+     "color": "blanco",
+     "separacion": -24,
+     "ancho": 0.95,
+     "interlineado": 0.9
+    },
+    {
+     "t": "texto",
+     "texto": "65 sets",
+     "fuente": "jost",
+     "peso": 600,
+     "tam": 150,
+     "x": 0.05,
+     "y": "sigue",
+     "color": "blanco",
+     "separacion": -24,
+     "ancho": 0.95,
+     "interlineado": 0.9
+    },
+    {
+     "t": "texto",
+     "texto": "en una temporada",
+     "fuente": "jost",
+     "peso": 300,
+     "tam": 96,
+     "x": 0.12,
+     "y": "sigue",
+     "color": "blanco",
+     "separacion": -14,
+     "ancho": 0.95,
+     "interlineado": 0.9
+    },
+    {
+     "t": "columnas",
+     "items": [
+      "Me Caigo\nde Risa",
+      "*un set*\npor episodio",
+      "*guárdalo*\npara después"
+     ],
+     "y": 0.87,
+     "tam": 36
+    }
+   ]
+  },
+  {
+   "fondo": "violeta",
+   "grano": 0.07,
+   "elementos": [
+    {
+     "t": "garabato",
+     "forma": "estrella5",
+     "x": 0.2,
+     "y": 0.12,
+     "tam": 50,
+     "color": "amarillo"
+    },
+    {
+     "t": "garabato",
+     "forma": "estrella5",
+     "x": 0.86,
+     "y": 0.2,
+     "tam": 36,
+     "color": "amarillo"
+    },
+    {
+     "t": "garabato",
+     "forma": "estrella5",
+     "x": 0.12,
+     "y": 0.84,
+     "tam": 34,
+     "color": "amarillo"
+    },
+    {
+     "t": "garabato",
+     "forma": "estrella5",
+     "x": 0.84,
+     "y": 0.9,
+     "tam": 56,
+     "color": "amarillo"
+    },
+    {
+     "t": "texto",
+     "texto": "**lo que ves**\n**en la tele**\n**dura**\n**15 minutos**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 128,
+     "x": 0.05,
+     "y": 0.22,
+     "color": "amarillo",
+     "align": "center",
+     "ancho": 0.9,
+     "interlineado": 0.95,
+     "separacion": 0
+    },
+    {
+     "t": "texto",
+     "texto": "*(armarlo toma dos días)*",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 46,
+     "x": 0.05,
+     "y": "sigue",
+     "align": "center",
+     "ancho": 0.9,
+     "color": "amarillo",
+     "separacion": 30
+    },
+    {
+     "t": "burbuja",
+     "texto": "esto es lo que hago en esos dos días",
+     "x": 0.12,
+     "y": 0.7,
+     "tam": 34,
+     "giro": -4,
+     "cola": 0.3,
+     "color": "blanco",
+     "color_texto": "violeta",
+     "fuente": "jost",
+     "italic": true
+    }
+   ]
+  },
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/mecaigoderisa-peru-2026/IMG_20260610_173121.webp",
+   "degradado": "abajo",
+   "elementos": [
+    {
+     "t": "nota",
+     "texto": "así empieza: vacío",
+     "x": 0.05,
+     "y": 0.2,
+     "tam": 58,
+     "giro": -4,
+     "color": "auto"
+    },
+    {
+     "t": "flecha",
+     "desde": [
+      0.16,
+      0.27
+     ],
+     "hasta": [
+      0.3,
+      0.5
+     ],
+     "color": "auto"
+    },
+    {
+     "t": "texto",
+     "texto": "**01**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 70,
+     "x": 0.06,
+     "y": 0.57,
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 10,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -4
+    },
+    {
+     "t": "texto",
+     "texto": "**Primero decido**\n**qué ve la cámara**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 84,
+     "x": 0.06,
+     "y": "sigue",
+     "color": "blanco",
+     "align": "left",
+     "ancho": 0.88,
+     "interlineado": 0.95,
+     "separacion": 16
+    },
+    {
+     "t": "texto",
+     "texto": "El brief trae tema, paleta e idea. Antes de dibujar, marco qué entra en cuadro: **lo que la cámara no ve, no se construye.** Así 48 horas alcanzan.",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 37,
+     "x": 0.06,
+     "y": "sigue",
+     "ancho": 0.86,
+     "align": "left",
+     "color": "blanco",
+     "separacion": 16
+    }
+   ]
+  },
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/mecaigoderisa-peru-2026/IMG_8347.webp",
+   "degradado": "abajo",
+   "elementos": [
+    {
+     "t": "burbuja",
+     "texto": "¿y el set de mañana?",
+     "x": 0.3,
+     "y": 0.06,
+     "tam": 40,
+     "giro": -5,
+     "cola": 0.12,
+     "color": "violeta",
+     "color_texto": "blanco",
+     "fuente": "jost",
+     "italic": true
+    },
+    {
+     "t": "texto",
+     "texto": "**02**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 70,
+     "x": 0.72,
+     "y": 0.6,
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 10,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -4
+    },
+    {
+     "t": "texto",
+     "texto": "**Una fila por set**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 96,
+     "x": 0.06,
+     "y": 0.68,
+     "color": "blanco",
+     "align": "left",
+     "ancho": 0.88,
+     "interlineado": 0.95,
+     "separacion": 0
+    },
+    {
+     "t": "texto",
+     "texto": "Con un set por episodio, siempre hay más de uno en marcha. Mi tracker tiene **una fila por set y una columna por etapa**, de los planos a la grabación. Si algo se atrasa, lo veo antes de que sea tarde.",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 35,
+     "x": 0.06,
+     "y": "sigue",
+     "ancho": 0.88,
+     "align": "left",
+     "color": "blanco",
+     "separacion": 12
+    }
+   ]
+  },
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/mecaigoderisa-peru-2026/IMG_20260518_175512.webp",
+   "elementos": [
+    {
+     "t": "texto",
+     "texto": "**03**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 70,
+     "x": 0.06,
+     "y": 0.05,
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 10,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -4
+    },
+    {
+     "t": "texto",
+     "texto": "**sí, todo inclinado**",
+     "fuente": "jost",
+     "peso": 500,
+     "tam": 46,
+     "x": 0.04,
+     "y": 0.5,
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 10,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -16
+    },
+    {
+     "t": "garabato",
+     "forma": "rayas",
+     "x": 0.86,
+     "y": 0.36,
+     "tam": 60,
+     "color": "auto"
+    },
+    {
+     "t": "notas",
+     "texto": "En una rampa nada se queda quieto. Muebles, puertas y utilería se fijan, o se deslizan. El peso se piensa desde el plano, no el día del montaje.",
+     "x": 0.07,
+     "y": 0.64,
+     "ancho": 0.86,
+     "tam": 32,
+     "giro": 2
+    }
+   ]
+  },
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/mecaigoderisa-peru-2026/IMG_20260601_094119.webp",
+   "degradado": "arriba",
+   "elementos": [
+    {
+     "t": "texto",
+     "texto": "**04**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 70,
+     "x": 0.78,
+     "y": 0.04,
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 10,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -4
+    },
+    {
+     "t": "texto",
+     "texto": "fotografía",
+     "fuente": "jost",
+     "peso": 300,
+     "tam": 120,
+     "x": 0.05,
+     "y": 0.12,
+     "color": "blanco",
+     "separacion": 0,
+     "ancho": 0.95,
+     "interlineado": 0.9
+    },
+    {
+     "t": "texto",
+     "texto": "tu set vacío",
+     "fuente": "jost",
+     "peso": 300,
+     "tam": 120,
+     "x": 0.16,
+     "y": "sigue",
+     "color": "blanco",
+     "separacion": -24,
+     "ancho": 0.95,
+     "interlineado": 0.9
+    },
+    {
+     "t": "garabato",
+     "forma": "brillo",
+     "x": 0.7,
+     "y": 0.4,
+     "tam": 60,
+     "color": "auto"
+    },
+    {
+     "t": "texto",
+     "texto": "Es tu mejor material de portafolio: el set completo,",
+     "fuente": "jost",
+     "peso": 500,
+     "tam": 34,
+     "x": 0.07,
+     "y": 0.82,
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 10,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": 2
+    },
+    {
+     "t": "texto",
+     "texto": "justo antes de que entre el elenco.",
+     "fuente": "jost",
+     "peso": 500,
+     "tam": 34,
+     "x": 0.07,
+     "y": "sigue",
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 4,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": 2
+    }
+   ]
+  },
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/mecaigoderisa-peru-2026/IMG_9684.webp",
+   "degradado": "abajo",
+   "elementos": [
+    {
+     "t": "nota",
+     "texto": "lo que tomó dos días…",
+     "x": 0.42,
+     "y": 0.06,
+     "tam": 64,
+     "giro": -4,
+     "color": "auto"
+    },
+    {
+     "t": "garabato",
+     "forma": "rayas",
+     "x": 0.08,
+     "y": 0.2,
+     "tam": 70,
+     "color": "auto"
+    },
+    {
+     "t": "texto",
+     "texto": "**05**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 70,
+     "x": 0.06,
+     "y": 0.55,
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 10,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -4
+    },
+    {
+     "t": "texto",
+     "texto": "**Si se destruye,**\n**la seguridad**\n**se diseña**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 86,
+     "x": 0.06,
+     "y": "sigue",
+     "color": "blanco",
+     "align": "left",
+     "ancho": 0.88,
+     "interlineado": 0.95,
+     "separacion": 14
+    },
+    {
+     "t": "texto",
+     "texto": "El set se rompe en vivo en 15 minutos. **Qué cae, hacia dónde y quién está cerca** se define desde el plano.",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 36,
+     "x": 0.06,
+     "y": "sigue",
+     "ancho": 0.86,
+     "align": "left",
+     "color": "blanco",
+     "separacion": 14
+    }
+   ]
+  },
+  {
+   "fondo": "rubor",
+   "grano": 0.05,
+   "elementos": [
+    {
+     "t": "nota",
+     "texto": "cómo empezó todo",
+     "x": 0.07,
+     "y": 0.1,
+     "tam": 66,
+     "giro": -4,
+     "color": "violeta"
+    },
+    {
+     "t": "texto",
+     "texto": "**Cuando llegué,**\n**no había**\n**área de arte.**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 118,
+     "x": 0.07,
+     "y": 0.2,
+     "color": "violeta",
+     "align": "left",
+     "ancho": 0.88,
+     "interlineado": 0.95,
+     "separacion": 0
+    },
+    {
+     "t": "garabato",
+     "forma": "subrayado",
+     "x": 0.08,
+     "y": 0.51,
+     "tam": 80,
+     "color": "violeta",
+     "x2": 0.72
+    },
+    {
+     "t": "texto",
+     "texto": "Armé el flujo desde cero: **brief, tracker y protocolo de seguridad.**",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 42,
+     "x": 0.07,
+     "y": 0.58,
+     "ancho": 0.84,
+     "align": "left",
+     "color": "violeta",
+     "separacion": 14
+    },
+    {
+     "t": "texto",
+     "texto": "Si entras a un lugar sin proceso, empieza por ahí. El flujo es lo que te devuelve tiempo para diseñar.",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 42,
+     "x": 0.07,
+     "y": "sigue",
+     "ancho": 0.84,
+     "align": "left",
+     "color": "violeta",
+     "separacion": 24
+    },
+    {
+     "t": "garabato",
+     "forma": "corazon",
+     "x": 0.86,
+     "y": 0.9,
+     "tam": 70,
+     "color": "violeta"
+    }
+   ]
+  },
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/mecaigoderisa-peru-2026/IMG_1390.webp",
+   "degradado": "abajo",
+   "elementos": [
+    {
+     "t": "burbuja",
+     "texto": "¿cuál te hubiera gustado ver caer?",
+     "x": 0.18,
+     "y": 0.05,
+     "tam": 38,
+     "giro": 4,
+     "cola": 0.6,
+     "color": "blanco",
+     "color_texto": "violeta",
+     "fuente": "jost",
+     "italic": true
+    },
+    {
+     "t": "texto",
+     "texto": "**Gracias**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 170,
+     "x": 0.05,
+     "y": 0.66,
+     "color": "blanco",
+     "align": "center",
+     "ancho": 0.9,
+     "interlineado": 0.95,
+     "separacion": 0
+    },
+    {
+     "t": "texto",
+     "texto": "al equipo de **arte y construcción**",
+     "fuente": "jost",
+     "peso": 500,
+     "tam": 38,
+     "x": 0.25,
+     "y": "sigue",
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 6,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -2
+    },
+    {
+     "t": "nota",
+     "texto": "guárdalo si diseñas para tele",
+     "x": 0.2,
+     "y": "sigue",
+     "tam": 54,
+     "giro": -2,
+     "color": "auto"
+    },
+    {
+     "t": "garabato",
+     "forma": "corazon",
+     "x": 0.86,
+     "y": 0.66,
+     "tam": 70,
+     "color": "auto"
+    },
+    {
+     "t": "firma"
+    }
+   ]
+  }
+ ]
+}

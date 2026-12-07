@@ -1,0 +1,381 @@
+{
+ "slug": "2026-12-12-esl-one",
+ "laminas": [
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/esl-one-birmingham-2024/Vid%2020240416%20181314-poster.webp",
+   "oscurecer": 0.85,
+   "degradado": "abajo",
+   "elementos": [
+    {
+     "t": "nota",
+     "texto": "set real",
+     "x": 0.7,
+     "y": 0.56,
+     "tam": 62,
+     "giro": -5,
+     "color": "blanco"
+    },
+    {
+     "t": "garabato",
+     "forma": "circulo",
+     "x": 0.53,
+     "y": 0.41,
+     "tam": 60,
+     "color": "blanco",
+     "rx": 0.17,
+     "ry": 0.09,
+     "ancho": 6
+    },
+    {
+     "t": "texto",
+     "texto": "cómo se lleva",
+     "fuente": "jost",
+     "peso": 300,
+     "tam": 96,
+     "x": 0.05,
+     "y": 0.6,
+     "color": "blanco",
+     "separacion": 0,
+     "ancho": 0.95,
+     "interlineado": 0.9
+    },
+    {
+     "t": "texto",
+     "texto": "una marca a un set",
+     "fuente": "jost",
+     "peso": 600,
+     "tam": 96,
+     "x": 0.05,
+     "y": "sigue",
+     "color": "blanco",
+     "separacion": -16,
+     "ancho": 0.95,
+     "interlineado": 0.9
+    },
+    {
+     "t": "columnas",
+     "items": [
+      "ESL One\nBirmingham",
+      "*identidad*\nde torneo",
+      "*guárdalo*\npara después"
+     ],
+     "y": 0.88,
+     "tam": 36,
+     "color": "blanco"
+    }
+   ]
+  },
+  {
+   "fondo": "violeta",
+   "grano": 0.07,
+   "elementos": [
+    {
+     "t": "garabato",
+     "forma": "estrella5",
+     "x": 0.2,
+     "y": 0.1,
+     "tam": 50,
+     "color": "amarillo"
+    },
+    {
+     "t": "garabato",
+     "forma": "estrella5",
+     "x": 0.86,
+     "y": 0.18,
+     "tam": 36,
+     "color": "amarillo"
+    },
+    {
+     "t": "garabato",
+     "forma": "estrella5",
+     "x": 0.1,
+     "y": 0.86,
+     "tam": 34,
+     "color": "amarillo"
+    },
+    {
+     "t": "garabato",
+     "forma": "estrella5",
+     "x": 0.84,
+     "y": 0.9,
+     "tam": 56,
+     "color": "amarillo"
+    },
+    {
+     "t": "texto",
+     "texto": "**una marca**\n**no es**\n**solo un logo**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 130,
+     "x": 0.05,
+     "y": 0.26,
+     "color": "amarillo",
+     "align": "center",
+     "ancho": 0.9,
+     "interlineado": 0.95,
+     "separacion": 0
+    },
+    {
+     "t": "texto",
+     "texto": "*(son colores, formas y ritmo)*",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 44,
+     "x": 0.08,
+     "y": "sigue",
+     "align": "center",
+     "ancho": 0.84,
+     "color": "amarillo",
+     "separacion": 30
+    }
+   ]
+  },
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/esl-one-birmingham-2024/1.webp",
+   "degradado": "arriba",
+   "elementos": [
+    {
+     "t": "texto",
+     "texto": "**01**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 70,
+     "x": 0.06,
+     "y": 0.04,
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 10,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -4
+    },
+    {
+     "t": "texto",
+     "texto": "**Saca las formas**\n**del key art**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 86,
+     "x": 0.06,
+     "y": "sigue",
+     "color": "blanco",
+     "align": "left",
+     "ancho": 0.88,
+     "interlineado": 0.95,
+     "separacion": 10
+    },
+    {
+     "t": "texto",
+     "texto": "Del arte del torneo salen los colores y las formas del set.",
+     "fuente": "jost",
+     "peso": 500,
+     "tam": 32,
+     "x": 0.06,
+     "y": "sigue",
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 12,
+     "ancho": 0.86,
+     "align": "left"
+    },
+    {
+     "t": "texto",
+     "texto": "El logo es lo último que se coloca.",
+     "fuente": "jost",
+     "peso": 500,
+     "tam": 32,
+     "x": 0.06,
+     "y": "sigue",
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 4,
+     "ancho": 0.86,
+     "align": "left"
+    },
+    {
+     "t": "nota",
+     "texto": "de aquí sale todo",
+     "x": 0.5,
+     "y": 0.52,
+     "tam": 58,
+     "giro": -5,
+     "color": "auto"
+    },
+    {
+     "t": "flecha",
+     "desde": [
+      0.62,
+      0.52
+     ],
+     "hasta": [
+      0.6,
+      0.41
+     ],
+     "color": "auto"
+    }
+   ]
+  },
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/esl-one-birmingham-2024/Vid%2020240416%20200350-poster.webp",
+   "degradado": "abajo",
+   "elementos": [
+    {
+     "t": "nota",
+     "texto": "el corazón del set",
+     "x": 0.5,
+     "y": 0.36,
+     "tam": 62,
+     "giro": -6,
+     "color": "auto"
+    },
+    {
+     "t": "flecha",
+     "desde": [
+      0.64,
+      0.44
+     ],
+     "hasta": [
+      0.55,
+      0.63
+     ],
+     "color": "auto"
+    },
+    {
+     "t": "texto",
+     "texto": "**02**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 70,
+     "x": 0.06,
+     "y": 0.66,
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 10,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -4
+    },
+    {
+     "t": "texto",
+     "texto": "**La mesa manda**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 96,
+     "x": 0.06,
+     "y": "sigue",
+     "color": "blanco",
+     "align": "left",
+     "ancho": 0.88,
+     "interlineado": 0.95,
+     "separacion": 10
+    },
+    {
+     "t": "texto",
+     "texto": "Es lo que más sale en cámara. Ahí va la luz y el detalle de marca.",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 34,
+     "x": 0.06,
+     "y": "sigue",
+     "ancho": 0.86,
+     "align": "left",
+     "color": "blanco",
+     "separacion": 10
+    }
+   ]
+  },
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/esl-one-birmingham-2024/Esl-poster.webp",
+   "degradado": "arriba",
+   "elementos": [
+    {
+     "t": "texto",
+     "texto": "**03**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 70,
+     "x": 0.06,
+     "y": 0.04,
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 10,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -4
+    },
+    {
+     "t": "texto",
+     "texto": "**Diseña para**\n**la pantalla**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 86,
+     "x": 0.06,
+     "y": "sigue",
+     "color": "blanco",
+     "align": "left",
+     "ancho": 0.88,
+     "interlineado": 0.95,
+     "separacion": 10
+    },
+    {
+     "t": "texto",
+     "texto": "Así lo veía la audiencia. Lo que importa no es cómo se ve el estudio, sino lo que queda en cuadro.",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 34,
+     "x": 0.06,
+     "y": "sigue",
+     "ancho": 0.8,
+     "align": "left",
+     "color": "blanco",
+     "separacion": 10
+    }
+   ]
+  },
+  {
+   "fondo": "rubor",
+   "grano": 0.06,
+   "elementos": [
+    {
+     "t": "nota",
+     "texto": "antes de llevar una marca a un set",
+     "x": 0.08,
+     "y": 0.1,
+     "tam": 64,
+     "giro": -4,
+     "color": "violeta"
+    },
+    {
+     "t": "texto",
+     "texto": "**Mi checklist**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 96,
+     "x": 0.07,
+     "y": "sigue",
+     "color": "violeta",
+     "align": "left",
+     "ancho": 0.88,
+     "interlineado": 0.95,
+     "separacion": 6
+    },
+    {
+     "t": "notas",
+     "texto": "Colores del key art. Una o dos formas que se repiten. El logo en un solo lugar fuerte. La luz acompañando a la marca, no compitiendo con ella.",
+     "x": 0.07,
+     "y": 0.44,
+     "ancho": 0.86,
+     "tam": 40,
+     "giro": -2
+    },
+    {
+     "t": "garabato",
+     "forma": "brillo",
+     "x": 0.88,
+     "y": 0.4,
+     "tam": 60,
+     "color": "violeta"
+    }
+   ]
+  }
+ ]
+}
