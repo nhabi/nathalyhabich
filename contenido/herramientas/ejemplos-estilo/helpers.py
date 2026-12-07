@@ -49,3 +49,54 @@ def PAGINA_GRANDE(t, sub, y=0.24, tam=120, fondo="violeta", col="blanco", extra=
 def PAGINA_NOTAS(titulo, nota, notas, fondo="violeta", col="blanco", tam=40):
     return {"fondo": fondo, "grano": 0.06, "elementos": [N(nota, 0.08, 0.1, 64, -4, color=col), T(titulo, 0.07, "sigue", 96, color=col, sep=6),
         {"t": "notas", "texto": notas, "x": 0.07, "y": 0.44, "ancho": 0.86, "tam": tam, "giro": -2}, G("brillo", 0.88, 0.4, 60, color=col)]}
+
+
+# ---------------------------------------------------------------------------
+# LAS 5 PÁGINAS CREADAS APROBADAS POR NATHALY (07/12/2026). Úsalas tal cual:
+# solo cambia textos y fotos. Solo fucsia, violeta y blanco.
+# ---------------------------------------------------------------------------
+def _TX(t, x, y, tam, color="violeta", peso=400, fuente="jost", align="left", ancho=0.86, sep=0, inter=0.95, caja=None):
+    e = {"t": "texto", "texto": t, "fuente": fuente, "peso": peso, "tam": tam, "x": x, "y": y, "color": color,
+         "align": align, "ancho": ancho, "separacion": sep, "interlineado": inter}
+    if caja: e["caja"] = caja
+    return e
+
+def FICHA(linea_fina, linea_franja, frase_cursiva, cierre_lineas):
+    """1 · Ficha con pinza sobre fondo blanco. cierre_lineas: 2-3 líneas alineadas a la derecha (usa **negrita**; la última sale fucsia)."""
+    el = [_TX(linea_fina, 0.09, 0.08, 74), _TX(f"**{linea_franja}**", 0.09, "sigue", 74, "blanco", caja="violeta", sep=6),
+          {"t": "papel", "estilo": "ficha", "x": 0.16, "y": 0.36, "ancho": 0.68, "alto": 0.27, "giro": 3, "color": "blanco", "kraft": "rosa"},
+          {"t": "texto", "texto": f"*{frase_cursiva}*", "fuente": "bitter", "peso": 400, "tam": 42, "x": 0.27, "y": 0.425, "ancho": 0.52, "color": "violeta", "interlineado": 1.25}]
+    for i, ln in enumerate(cierre_lineas):
+        el.append(_TX(ln, 0.3, 0.74 if i == 0 else "sigue", 54, "rosa" if i == len(cierre_lineas) - 1 else "violeta", align="right", ancho=0.62, sep=4))
+    return {"fondo": "blanco", "grano": 0.04, "elementos": el}
+
+def CINTA(foto, palabra_fina, lineas_negrita, firma="@nathalyhabich"):
+    """2 · Hoja con cinta sobre una foto. lineas_negrita: 2-4 líneas cortas en violeta."""
+    return {"foto": foto, "elementos": [
+        {"t": "papel", "estilo": "cinta", "x": 0.18, "y": 0.3, "ancho": 0.64, "alto": 0.46, "giro": -2, "color": "blanco"},
+        _TX(palabra_fina, 0.25, 0.4, 96, "rosa"), _TX("\n".join(f"**{l}**" for l in lineas_negrita), 0.25, "sigue", 92, sep=-6),
+        _TX(firma, 0.25, 0.71, 30, align="center", ancho=0.5)]}
+
+def CARPETA(foto, pestanas, titulo_mayus, globo, boton="DESLIZA  →"):
+    """3 · Carpeta violeta con pestañas sobre foto desenfocada. Ideal portada de carruseles de proceso."""
+    return {"foto": foto, "desenfoque": 3, "elementos": [
+        {"t": "papel", "estilo": "carpeta", "x": 0.1, "y": 0.4, "ancho": 0.8, "alto": 0.36, "color": "violeta", "pestanas": pestanas},
+        _TX(titulo_mayus, 0.15, 0.46, 70, "blanco", 700, ancho=0.6),
+        {"t": "burbuja", "texto": globo, "x": 0.5, "y": 0.27, "tam": 36, "giro": -8, "cola": 0.2, "color": "blanco", "color_texto": "violeta", "fuente": "script", "italic": False},
+        S(boton, 0.62, 0.68, 30, color="blanco", caja="rosa", peso=600)]}
+
+def FOTO_OSCURA(foto, titulo, sub_con_subrayado, cierre=""):
+    """4 · Foto oscurecida sin grano, texto blanco grande centrado y destellos fucsia. En sub usa __palabra__ para subrayar."""
+    el = [G("destello", 0.84, 0.2, 44, color="rosa"), G("destello", 0.12, 0.84, 40, color="rosa"),
+          _TX(titulo, 0.05, 0.3, 120, "blanco", 500, align="center", ancho=0.9, inter=0.92),
+          _TX(sub_con_subrayado, 0.05, "sigue", 76, "blanco", align="center", ancho=0.9, sep=20, inter=1.05)]
+    if cierre: el.append(_TX(cierre, 0.05, "sigue", 40, "blanco", align="center", ancho=0.9, sep=40))
+    return {"foto": foto, "oscurecer": 0.45, "elementos": el}
+
+def NOTAS(nota_mano, titulo, texto_notas, foto=None):
+    """5 · Tarjeta de Notas sobre fondo violeta (o sobre foto desenfocada y oscurecida si das foto). Nunca sobre blanco."""
+    el = [N(nota_mano, 0.08, 0.1, 64, -4, color="blanco"), T(titulo, 0.07, "sigue", 96, color="blanco", sep=6),
+          {"t": "notas", "texto": texto_notas, "x": 0.07, "y": 0.44, "ancho": 0.86, "tam": 38, "giro": -2, "resaltado": "rosa", "color_texto": "blanco"},
+          G("brillo", 0.88, 0.4, 60, color="rosa")]
+    if foto: return {"foto": foto, "desenfoque": 6, "oscurecer": 0.55, "elementos": el}
+    return {"fondo": "violeta", "elementos": el}
