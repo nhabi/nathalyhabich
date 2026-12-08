@@ -1,0 +1,382 @@
+{
+ "slug": "2026-12-10-primera-semana",
+ "laminas": [
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/mecaigoderisa-peru-2026/IMG_20260624_203403.webp",
+   "oscurecer": 0.78,
+   "degradado": "abajo",
+   "elementos": [
+    {
+     "t": "texto",
+     "texto": "lo que le diría",
+     "fuente": "jost",
+     "peso": 300,
+     "tam": 104,
+     "x": 0.05,
+     "y": 0.05,
+     "color": "blanco",
+     "separacion": 0,
+     "ancho": 0.95,
+     "interlineado": 0.9
+    },
+    {
+     "t": "texto",
+     "texto": "a quien entra",
+     "fuente": "jost",
+     "peso": 300,
+     "tam": 104,
+     "x": 0.2,
+     "y": "sigue",
+     "color": "blanco",
+     "separacion": -20,
+     "ancho": 0.95,
+     "interlineado": 0.9
+    },
+    {
+     "t": "texto",
+     "texto": "a dirigir arte",
+     "fuente": "jost",
+     "peso": 600,
+     "tam": 104,
+     "x": 0.05,
+     "y": "sigue",
+     "color": "blanco",
+     "separacion": -20,
+     "ancho": 0.95,
+     "interlineado": 0.9
+    },
+    {
+     "t": "texto",
+     "texto": "en tele diaria",
+     "fuente": "jost",
+     "peso": 300,
+     "tam": 104,
+     "x": 0.2,
+     "y": "sigue",
+     "color": "blanco",
+     "separacion": -20,
+     "ancho": 0.95,
+     "interlineado": 0.9
+    },
+    {
+     "t": "columnas",
+     "items": [
+      "*4 cosas*\nque aprendí",
+      "Me Caigo\nde Risa",
+      "*guárdalo*\npara después"
+     ],
+     "y": 0.87,
+     "tam": 36,
+     "color": "blanco"
+    }
+   ]
+  },
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/mecaigoderisa-peru-2026/IMG_20260601_094119.webp",
+   "degradado": "arriba",
+   "elementos": [
+    {
+     "t": "texto",
+     "texto": "**01**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 70,
+     "x": 0.06,
+     "y": 0.04,
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 10,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -4
+    },
+    {
+     "t": "texto",
+     "texto": "**Pide una semana**\n**de adaptación**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 86,
+     "x": 0.06,
+     "y": "sigue",
+     "color": "blanco",
+     "align": "left",
+     "ancho": 0.88,
+     "interlineado": 0.95,
+     "separacion": 10
+    },
+    {
+     "t": "texto",
+     "texto": "Yo me demoré una semana y media. Al principio pensé que no lo iba a lograr. Dilo antes de entrar: mientras te adaptas, se sigue resolviendo como se venía haciendo.",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 34,
+     "x": 0.06,
+     "y": "sigue",
+     "ancho": 0.84,
+     "align": "left",
+     "color": "blanco",
+     "separacion": 12
+    },
+    {
+     "t": "garabato",
+     "forma": "brillo",
+     "x": 0.7,
+     "y": 0.42,
+     "tam": 60,
+     "color": "auto"
+    }
+   ]
+  },
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/mecaigoderisa-peru-2026/IMG_20260518_175512.webp",
+   "degradado": "arriba",
+   "elementos": [
+    {
+     "t": "texto",
+     "texto": "**02**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 70,
+     "x": 0.06,
+     "y": 0.04,
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 10,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -4
+    },
+    {
+     "t": "texto",
+     "texto": "**No prometas ponerte**\n**al día en 3 días**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 78,
+     "x": 0.06,
+     "y": "sigue",
+     "color": "blanco",
+     "align": "left",
+     "ancho": 0.88,
+     "interlineado": 0.95,
+     "separacion": 10
+    },
+    {
+     "t": "nota",
+     "texto": "el equipo que ya\nvenía resolviendo",
+     "x": 0.04,
+     "y": 0.34,
+     "tam": 54,
+     "giro": -5,
+     "color": "blanco"
+    },
+    {
+     "t": "flecha",
+     "desde": [
+      0.36,
+      0.42
+     ],
+     "hasta": [
+      0.5,
+      0.44
+     ],
+     "color": "blanco"
+    },
+    {
+     "t": "texto",
+     "texto": "Fue mi primer error. Confié en ellos mientras",
+     "fuente": "jost",
+     "peso": 500,
+     "tam": 30,
+     "x": 0.05,
+     "y": 0.86,
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 10,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": 2
+    },
+    {
+     "t": "texto",
+     "texto": "yo me adelantaba a la semana siguiente.",
+     "fuente": "jost",
+     "peso": 500,
+     "tam": 30,
+     "x": 0.05,
+     "y": "sigue",
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 2,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": 2
+    }
+   ]
+  },
+  {
+   "fondo": "violeta",
+   "elementos": [
+    {
+     "t": "nota",
+     "texto": "03 · el primer día",
+     "x": 0.08,
+     "y": 0.1,
+     "tam": 64,
+     "giro": -4,
+     "color": "blanco"
+    },
+    {
+     "t": "texto",
+     "texto": "**Lo que**\n**pregunto**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 96,
+     "x": 0.07,
+     "y": "sigue",
+     "color": "blanco",
+     "align": "left",
+     "ancho": 0.88,
+     "interlineado": 0.95,
+     "separacion": 6
+    },
+    {
+     "t": "notas",
+     "texto": "¿Quién es mi productor de arte? ¿Quién compra y quién construye? ¿Hay proveedores externos o del canal? ¿Cuánto hay para montaje, desmontaje y preproducción? ¿En cuánto llega el guion?",
+     "x": 0.07,
+     "y": 0.44,
+     "ancho": 0.86,
+     "tam": 38,
+     "giro": -2,
+     "resaltado": "rosa",
+     "color_texto": "blanco"
+    },
+    {
+     "t": "garabato",
+     "forma": "brillo",
+     "x": 0.88,
+     "y": 0.4,
+     "tam": 60,
+     "color": "rosa"
+    }
+   ]
+  },
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/mecaigoderisa-peru-2026/IMG_8347.webp",
+   "degradado": "abajo",
+   "elementos": [
+    {
+     "t": "burbuja",
+     "texto": "¿por qué se demora?",
+     "x": 0.3,
+     "y": 0.06,
+     "tam": 40,
+     "giro": -5,
+     "cola": 0.12,
+     "color": "violeta",
+     "color_texto": "blanco",
+     "fuente": "jost",
+     "italic": true
+    },
+    {
+     "t": "texto",
+     "texto": "**04**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 70,
+     "x": 0.72,
+     "y": 0.6,
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 10,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -4
+    },
+    {
+     "t": "texto",
+     "texto": "**No te lo tomes**\n**personal**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 90,
+     "x": 0.06,
+     "y": 0.68,
+     "color": "blanco",
+     "align": "left",
+     "ancho": 0.88,
+     "interlineado": 0.95,
+     "separacion": 0
+    },
+    {
+     "t": "texto",
+     "texto": "Si algo no se mueve, casi nunca es contra ti: alguien está esperando una aprobación para poder ayudarte. Siéntate a conversar y averigua por qué.",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 34,
+     "x": 0.06,
+     "y": "sigue",
+     "ancho": 0.88,
+     "align": "left",
+     "color": "blanco",
+     "separacion": 12
+    }
+   ]
+  },
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/mecaigoderisa-peru-2026/IMG_1390.webp",
+   "elementos": [
+    {
+     "t": "papel",
+     "estilo": "cinta",
+     "x": 0.18,
+     "y": 0.3,
+     "ancho": 0.64,
+     "alto": 0.46,
+     "giro": -2,
+     "color": "blanco"
+    },
+    {
+     "t": "texto",
+     "texto": "guárdalo",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 96,
+     "x": 0.25,
+     "y": 0.4,
+     "color": "rosa",
+     "align": "left",
+     "ancho": 0.86,
+     "separacion": 0,
+     "interlineado": 0.95
+    },
+    {
+     "t": "texto",
+     "texto": "**para tu**\n**primera**\n**semana**",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 92,
+     "x": 0.25,
+     "y": "sigue",
+     "color": "violeta",
+     "align": "left",
+     "ancho": 0.86,
+     "separacion": -6,
+     "interlineado": 0.95
+    },
+    {
+     "t": "texto",
+     "texto": "@nathalyhabich",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 30,
+     "x": 0.25,
+     "y": 0.71,
+     "color": "violeta",
+     "align": "center",
+     "ancho": 0.5,
+     "separacion": 0,
+     "interlineado": 0.95
+    }
+   ]
+  }
+ ]
+}

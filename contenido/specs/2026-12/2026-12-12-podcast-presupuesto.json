@@ -1,0 +1,473 @@
+{
+ "slug": "2026-12-12-podcast-presupuesto",
+ "laminas": [
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/todogood-2025/todogood-final.webp",
+   "oscurecer": 0.6,
+   "degradado": "abajo",
+   "elementos": [
+    {
+     "t": "texto",
+     "texto": "cómo mejorar",
+     "fuente": "jost",
+     "peso": 300,
+     "tam": 104,
+     "x": 0.05,
+     "y": 0.56,
+     "color": "blanco",
+     "separacion": 0,
+     "ancho": 0.95,
+     "interlineado": 0.9
+    },
+    {
+     "t": "texto",
+     "texto": "el set de tu podcast",
+     "fuente": "jost",
+     "peso": 600,
+     "tam": 96,
+     "x": 0.05,
+     "y": "sigue",
+     "color": "blanco",
+     "separacion": -18,
+     "ancho": 0.95,
+     "interlineado": 0.9
+    },
+    {
+     "t": "texto",
+     "texto": "con poca plata",
+     "fuente": "jost",
+     "peso": 300,
+     "tam": 104,
+     "x": 0.2,
+     "y": "sigue",
+     "color": "blanco",
+     "separacion": -18,
+     "ancho": 0.95,
+     "interlineado": 0.9
+    },
+    {
+     "t": "columnas",
+     "items": [
+      "*5 ideas*\nbaratas",
+      "sin vinil\nimpreso",
+      "*guárdalo*\npara después"
+     ],
+     "y": 0.89,
+     "tam": 36,
+     "color": "blanco"
+    }
+   ]
+  },
+  {
+   "fondo": "blanco",
+   "grano": 0.04,
+   "elementos": [
+    {
+     "t": "texto",
+     "texto": "lo primero:",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 74,
+     "x": 0.09,
+     "y": 0.08,
+     "color": "violeta",
+     "align": "left",
+     "ancho": 0.86,
+     "separacion": 0,
+     "interlineado": 0.95
+    },
+    {
+     "t": "texto",
+     "texto": "**fuera los viniles**",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 74,
+     "x": 0.09,
+     "y": "sigue",
+     "color": "blanco",
+     "align": "left",
+     "ancho": 0.86,
+     "separacion": 6,
+     "interlineado": 0.95,
+     "caja": "violeta"
+    },
+    {
+     "t": "papel",
+     "estilo": "ficha",
+     "x": 0.16,
+     "y": 0.36,
+     "ancho": 0.68,
+     "alto": 0.27,
+     "giro": 3,
+     "color": "blanco",
+     "kraft": "rosa"
+    },
+    {
+     "t": "texto",
+     "texto": "*Un vinil impreso no te da profundidad para nada. Todo plano es lo peor que se puede hacer.*",
+     "fuente": "bitter",
+     "peso": 400,
+     "tam": 42,
+     "x": 0.27,
+     "y": 0.425,
+     "ancho": 0.52,
+     "color": "violeta",
+     "interlineado": 1.25
+    },
+    {
+     "t": "texto",
+     "texto": "con una cámara tienes",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 54,
+     "x": 0.3,
+     "y": 0.74,
+     "color": "violeta",
+     "align": "right",
+     "ancho": 0.62,
+     "separacion": 4,
+     "interlineado": 0.95
+    },
+    {
+     "t": "texto",
+     "texto": "la oportunidad de tener",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 54,
+     "x": 0.3,
+     "y": "sigue",
+     "color": "violeta",
+     "align": "right",
+     "ancho": 0.62,
+     "separacion": 4,
+     "interlineado": 0.95
+    },
+    {
+     "t": "texto",
+     "texto": "**capas de profundidad**.",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 54,
+     "x": 0.3,
+     "y": "sigue",
+     "color": "rosa",
+     "align": "right",
+     "ancho": 0.62,
+     "separacion": 4,
+     "interlineado": 0.95
+    }
+   ]
+  },
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/lamula-2025/27_resultado.webp",
+   "degradado": "abajo",
+   "elementos": [
+    {
+     "t": "texto",
+     "texto": "**01**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 70,
+     "x": 0.06,
+     "y": 0.62,
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 10,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -4
+    },
+    {
+     "t": "texto",
+     "texto": "**Mínimo 3 capas**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 96,
+     "x": 0.06,
+     "y": "sigue",
+     "color": "blanco",
+     "align": "left",
+     "ancho": 0.88,
+     "interlineado": 0.95,
+     "separacion": 8
+    },
+    {
+     "t": "texto",
+     "texto": "Una a 1 metro, otra a 1,10, otra a 1,15. Si no hay paredes, crea profundidad con un mueble, una planta o una pared falsa.",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 34,
+     "x": 0.06,
+     "y": "sigue",
+     "ancho": 0.86,
+     "align": "left",
+     "color": "blanco",
+     "separacion": 10
+    },
+    {
+     "t": "texto",
+     "texto": "**capa 3**",
+     "fuente": "jost",
+     "peso": 500,
+     "tam": 40,
+     "x": 0.03,
+     "y": 0.03,
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 10,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -4
+    },
+    {
+     "t": "flecha",
+     "desde": [
+      0.1,
+      0.08
+     ],
+     "hasta": [
+      0.12,
+      0.15
+     ],
+     "color": "violeta"
+    },
+    {
+     "t": "texto",
+     "texto": "**capa 2**",
+     "fuente": "jost",
+     "peso": 500,
+     "tam": 40,
+     "x": 0.74,
+     "y": 0.03,
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 10,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": 4
+    },
+    {
+     "t": "flecha",
+     "desde": [
+      0.8,
+      0.08
+     ],
+     "hasta": [
+      0.72,
+      0.19
+     ],
+     "color": "violeta"
+    },
+    {
+     "t": "texto",
+     "texto": "**capa 1**",
+     "fuente": "jost",
+     "peso": 500,
+     "tam": 40,
+     "x": 0.74,
+     "y": 0.46,
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 10,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -3
+    },
+    {
+     "t": "flecha",
+     "desde": [
+      0.78,
+      0.51
+     ],
+     "hasta": [
+      0.62,
+      0.57
+     ],
+     "color": "blanco"
+    }
+   ]
+  },
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/todogood-2025/IMG_20251023_172545_todo-good.webp",
+   "degradado": "arriba",
+   "elementos": [
+    {
+     "t": "texto",
+     "texto": "**02**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 70,
+     "x": 0.06,
+     "y": 0.04,
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 10,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -4
+    },
+    {
+     "t": "texto",
+     "texto": "**Luces atrás,**\n**a distintas alturas**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 80,
+     "x": 0.06,
+     "y": "sigue",
+     "color": "blanco",
+     "align": "left",
+     "ancho": 0.88,
+     "interlineado": 0.95,
+     "separacion": 10
+    },
+    {
+     "t": "texto",
+     "texto": "Una lámpara más baja, otra más alta, de colores que vayan con tu marca. Si es LED, que sea potente: la luz de adelante apaga la de atrás.",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 33,
+     "x": 0.06,
+     "y": "sigue",
+     "ancho": 0.84,
+     "align": "left",
+     "color": "blanco",
+     "separacion": 10
+    },
+    {
+     "t": "texto",
+     "texto": "**sin plata: graba con luz natural**",
+     "fuente": "jost",
+     "peso": 500,
+     "tam": 36,
+     "x": 0.08,
+     "y": 0.88,
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 10,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -3
+    }
+   ]
+  },
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/canalya-2025/iso1.webp",
+   "desenfoque": 6,
+   "oscurecer": 0.55,
+   "elementos": [
+    {
+     "t": "nota",
+     "texto": "03 · podcast de misterio",
+     "x": 0.08,
+     "y": 0.1,
+     "tam": 64,
+     "giro": -4,
+     "color": "blanco"
+    },
+    {
+     "t": "texto",
+     "texto": "**Objetos**\n**con razón**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 96,
+     "x": 0.07,
+     "y": "sigue",
+     "color": "blanco",
+     "align": "left",
+     "ancho": 0.88,
+     "interlineado": 0.95,
+     "separacion": 6
+    },
+    {
+     "t": "notas",
+     "texto": "Nada de plantita, librito y adorno: eso lo hace todo el mundo. Si es de misterio: una pistola, un mapa de seguimiento policial, una persiana caída, como el edificio de un espía.",
+     "x": 0.07,
+     "y": 0.44,
+     "ancho": 0.86,
+     "tam": 38,
+     "giro": -2,
+     "resaltado": "rosa",
+     "color_texto": "blanco"
+    },
+    {
+     "t": "garabato",
+     "forma": "brillo",
+     "x": 0.88,
+     "y": 0.4,
+     "tam": 60,
+     "color": "rosa"
+    }
+   ]
+  },
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/lamula-2025/IMG_20250104_112744.webp",
+   "degradado": "abajo",
+   "elementos": [
+    {
+     "t": "burbuja",
+     "texto": "¿por qué está ese cuadro ahí?",
+     "x": 0.06,
+     "y": 0.08,
+     "tam": 38,
+     "giro": 4,
+     "cola": 0.7,
+     "color": "violeta",
+     "color_texto": "blanco",
+     "fuente": "jost",
+     "italic": true
+    },
+    {
+     "t": "texto",
+     "texto": "**04**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 70,
+     "x": 0.06,
+     "y": 0.62,
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 10,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -4
+    },
+    {
+     "t": "texto",
+     "texto": "**Que todo tenga**\n**una razón**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 90,
+     "x": 0.06,
+     "y": "sigue",
+     "color": "blanco",
+     "align": "left",
+     "ancho": 0.88,
+     "interlineado": 0.95,
+     "separacion": 10
+    },
+    {
+     "t": "texto",
+     "texto": "Lo que pones atrás tiene que ver con tu concepto. Si no sabes por qué está ahí, sobra.",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 34,
+     "x": 0.06,
+     "y": "sigue",
+     "ancho": 0.86,
+     "align": "left",
+     "color": "blanco",
+     "separacion": 10
+    },
+    {
+     "t": "nota",
+     "texto": "guárdalo si grabas en tu sala",
+     "x": 0.06,
+     "y": "sigue",
+     "tam": 50,
+     "giro": -2,
+     "color": "blanco"
+    }
+   ]
+  }
+ ]
+}
