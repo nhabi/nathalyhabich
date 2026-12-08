@@ -104,7 +104,7 @@
     },
     {
      "t": "texto",
-     "texto": "*Un vinil impreso no te da profundidad para nada. Todo plano es lo peor que se puede hacer.*",
+     "texto": "*Un vinil impreso se ve plano, y en cámara lo plano es lo peor que te puede pasar.*",
      "fuente": "bitter",
      "peso": 400,
      "tam": 42,
@@ -116,7 +116,7 @@
     },
     {
      "t": "texto",
-     "texto": "con una cámara tienes",
+     "texto": "la cámara te regala",
      "fuente": "jost",
      "peso": 400,
      "tam": 54,
@@ -130,7 +130,7 @@
     },
     {
      "t": "texto",
-     "texto": "la oportunidad de tener",
+     "texto": "la oportunidad de jugar",
      "fuente": "jost",
      "peso": 400,
      "tam": 54,
@@ -144,7 +144,7 @@
     },
     {
      "t": "texto",
-     "texto": "**capas de profundidad**.",
+     "texto": "con **capas de profundidad**.",
      "fuente": "jost",
      "peso": 400,
      "tam": 54,
@@ -193,7 +193,7 @@
     },
     {
      "t": "texto",
-     "texto": "Una a 1 metro, otra a 1,10, otra a 1,15. Si no hay paredes, crea profundidad con un mueble, una planta o una pared falsa.",
+     "texto": "Algo a 1 metro, algo a 1,10 y algo a 1,15. ¿No hay paredes? Un mueble, una planta o una pared falsa también crean profundidad.",
      "fuente": "jost",
      "peso": 400,
      "tam": 34,
@@ -322,7 +322,7 @@
     },
     {
      "t": "texto",
-     "texto": "Una lámpara más baja, otra más alta, de colores que vayan con tu marca. Si es LED, que sea potente: la luz de adelante apaga la de atrás.",
+     "texto": "Una lámpara baja y otra alta, en colores que hablen de tu marca. ¿LED? Que sea potente: la luz que te ilumina adelante apaga la de atrás.",
      "fuente": "jost",
      "peso": 400,
      "tam": 33,
@@ -380,7 +380,7 @@
     },
     {
      "t": "notas",
-     "texto": "Nada de plantita, librito y adorno: eso lo hace todo el mundo. Si es de misterio: una pistola, un mapa de seguimiento policial, una persiana caída, como el edificio de un espía.",
+     "texto": "El combo plantita, librito y adorno lo tiene todo el mundo. Si tu podcast es de misterio: una pistola, un mapa de seguimiento policial y una persiana caída. Que parezca la oficina de un espía.",
      "x": 0.07,
      "y": 0.44,
      "ancho": 0.86,
@@ -447,7 +447,7 @@
     },
     {
      "t": "texto",
-     "texto": "Lo que pones atrás tiene que ver con tu concepto. Si no sabes por qué está ahí, sobra.",
+     "texto": "Todo lo que está detrás de ti debería contar algo de tu concepto. Si no sabes por qué está ahí, sobra.",
      "fuente": "jost",
      "peso": 400,
      "tam": 34,
