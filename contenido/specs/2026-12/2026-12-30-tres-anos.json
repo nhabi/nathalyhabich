@@ -1,0 +1,332 @@
+{
+ "slug": "2026-12-30-tres-anos",
+ "laminas": [
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/eliteleague-s1/IMG_20240327_201234.webp",
+   "oscurecer": 0.85,
+   "degradado": "abajo",
+   "elementos": [
+    {
+     "t": "burbuja",
+     "texto": "¡3 años!",
+     "x": 0.6,
+     "y": 0.08,
+     "tam": 46,
+     "giro": 6,
+     "cola": 0.15,
+     "color": "violeta",
+     "color_texto": "blanco",
+     "fuente": "jost",
+     "italic": true
+    },
+    {
+     "t": "texto",
+     "texto": "lo que me",
+     "fuente": "jost",
+     "peso": 300,
+     "tam": 110,
+     "x": 0.05,
+     "y": 0.58,
+     "color": "blanco",
+     "separacion": 0,
+     "ancho": 0.95,
+     "interlineado": 0.9
+    },
+    {
+     "t": "texto",
+     "texto": "enseñaron",
+     "fuente": "jost",
+     "peso": 300,
+     "tam": 110,
+     "x": 0.2,
+     "y": "sigue",
+     "color": "blanco",
+     "separacion": -20,
+     "ancho": 0.95,
+     "interlineado": 0.9
+    },
+    {
+     "t": "texto",
+     "texto": "3 años",
+     "fuente": "jost",
+     "peso": 600,
+     "tam": 150,
+     "x": 0.05,
+     "y": "sigue",
+     "color": "blanco",
+     "separacion": -20,
+     "ancho": 0.95,
+     "interlineado": 0.9
+    },
+    {
+     "t": "columnas",
+     "items": [
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "y": 0.9,
+     "tam": 36,
+     "color": "blanco"
+    }
+   ]
+  },
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/pgl-wallachia-season-1/Wallachia1-poster.webp",
+   "degradado": "abajo",
+   "elementos": [
+    {
+     "t": "texto",
+     "texto": "**2024**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 200,
+     "x": 0.05,
+     "y": 0.5,
+     "color": "blanco",
+     "align": "left",
+     "ancho": 0.88,
+     "interlineado": 0.95,
+     "separacion": 0
+    },
+    {
+     "t": "texto",
+     "texto": "**Confiar en que yo podía**",
+     "fuente": "jost",
+     "peso": 500,
+     "tam": 52,
+     "x": 0.06,
+     "y": "sigue",
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 0,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -3
+    },
+    {
+     "t": "texto",
+     "texto": "Venía asistiendo a otras directoras creyendo que no podía. Con ESB descubrí que podía crear mundos nuevos: medievales, o una universidad invadida por un monstruo.",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 33,
+     "x": 0.06,
+     "y": "sigue",
+     "ancho": 0.86,
+     "align": "left",
+     "color": "blanco",
+     "separacion": 14
+    }
+   ]
+  },
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/todogood-2025/IMG_20251023_172545_todo-good.webp",
+   "degradado": "abajo",
+   "elementos": [
+    {
+     "t": "nota",
+     "texto": "2025",
+     "x": 0.6,
+     "y": 0.06,
+     "tam": 96,
+     "giro": -6,
+     "color": "auto"
+    },
+    {
+     "t": "texto",
+     "texto": "**Dirigir algo**\n**grande**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 92,
+     "x": 0.06,
+     "y": 0.62,
+     "color": "blanco",
+     "align": "left",
+     "ancho": 0.88,
+     "interlineado": 0.95,
+     "separacion": 0
+    },
+    {
+     "t": "texto",
+     "texto": "Descubrí que podía dirigir un equipo grande, y que había gente que confiaba en mí más que yo misma.",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 34,
+     "x": 0.06,
+     "y": "sigue",
+     "ancho": 0.86,
+     "align": "left",
+     "color": "blanco",
+     "separacion": 10
+    }
+   ]
+  },
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/mecaigoderisa-peru-2026/IMG_20260518_175512.webp",
+   "elementos": [
+    {
+     "t": "texto",
+     "texto": "**2026**",
+     "fuente": "jost",
+     "peso": 500,
+     "tam": 80,
+     "x": 0.66,
+     "y": 0.05,
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 10,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": 6
+    },
+    {
+     "t": "texto",
+     "texto": "**Una máquina de diseñar**",
+     "fuente": "jost",
+     "peso": 500,
+     "tam": 56,
+     "x": 0.04,
+     "y": 0.5,
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 10,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -16
+    },
+    {
+     "t": "notas",
+     "texto": "Diseñar sets todos los días fue un entrenamiento de creatividad que nunca imaginé. Me estresaba horrible, y me encantó.",
+     "x": 0.07,
+     "y": 0.72,
+     "ancho": 0.86,
+     "tam": 32,
+     "giro": 2,
+     "resaltado": "rosa",
+     "color_texto": "blanco"
+    }
+   ]
+  },
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/mecaigoderisa-peru-2026/IMG_1501.webp",
+   "oscurecer": 0.45,
+   "elementos": [
+    {
+     "t": "garabato",
+     "forma": "destello",
+     "x": 0.84,
+     "y": 0.2,
+     "tam": 44,
+     "color": "rosa"
+    },
+    {
+     "t": "garabato",
+     "forma": "destello",
+     "x": 0.12,
+     "y": 0.84,
+     "tam": 40,
+     "color": "rosa"
+    },
+    {
+     "t": "texto",
+     "texto": "Créete\nantes",
+     "fuente": "jost",
+     "peso": 500,
+     "tam": 120,
+     "x": 0.05,
+     "y": 0.3,
+     "color": "blanco",
+     "align": "center",
+     "ancho": 0.9,
+     "separacion": 0,
+     "interlineado": 0.92
+    },
+    {
+     "t": "texto",
+     "texto": "no esperes que otros\nte __validen__.",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 76,
+     "x": 0.05,
+     "y": "sigue",
+     "color": "blanco",
+     "align": "center",
+     "ancho": 0.9,
+     "separacion": 20,
+     "interlineado": 1.05
+    },
+    {
+     "t": "texto",
+     "texto": "si volviera a empezar, eso cambiaría.",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 40,
+     "x": 0.05,
+     "y": "sigue",
+     "color": "blanco",
+     "align": "center",
+     "ancho": 0.9,
+     "separacion": 40,
+     "interlineado": 0.95
+    }
+   ]
+  },
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/mecaigoderisa-peru-2026/IMG_20260625_171844.webp",
+   "elementos": [
+    {
+     "t": "papel",
+     "estilo": "cinta",
+     "x": 0.18,
+     "y": 0.3,
+     "ancho": 0.64,
+     "alto": 0.46,
+     "giro": -2,
+     "color": "blanco"
+    },
+    {
+     "t": "texto",
+     "texto": "gracias",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 96,
+     "x": 0.25,
+     "y": 0.4,
+     "color": "rosa",
+     "align": "left",
+     "ancho": 0.86,
+     "separacion": 0,
+     "interlineado": 0.95
+    },
+    {
+     "t": "texto",
+     "texto": "**por mirar**\n**el proceso**\n**este año**",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 92,
+     "x": 0.25,
+     "y": "sigue",
+     "color": "violeta",
+     "align": "left",
+     "ancho": 0.86,
+     "separacion": -6,
+     "interlineado": 0.95
+    },
+    {
+     "t": "texto",
+     "texto": "@nathalyhabich",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 30,
+     "x": 0.25,
+     "y": 0.71,
+     "color": "violeta",
+     "align": "center",
+     "ancho": 0.5,
+     "separacion": 0,
+     "interlineado": 0.95
+    }
+   ]
+  }
+ ]
+}

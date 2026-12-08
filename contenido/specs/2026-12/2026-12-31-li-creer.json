@@ -1,0 +1,54 @@
+{
+ "slug": "2026-12-31-li-creer",
+ "laminas": [
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/mecaigoderisa-peru-2026/IMG_20260624_203403.webp",
+   "desenfoque": 6,
+   "oscurecer": 0.55,
+   "elementos": [
+    {
+     "t": "nota",
+     "texto": "lo que me dejó un proyecto difícil",
+     "x": 0.08,
+     "y": 0.1,
+     "tam": 64,
+     "giro": -4,
+     "color": "blanco"
+    },
+    {
+     "t": "texto",
+     "texto": "**Tres cosas**\n**que aprendí**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 96,
+     "x": 0.07,
+     "y": "sigue",
+     "color": "blanco",
+     "align": "left",
+     "ancho": 0.88,
+     "interlineado": 0.95,
+     "separacion": 6
+    },
+    {
+     "t": "notas",
+     "texto": "1. Poner mejores cláusulas.\n2. Protegerme como profesional.\n3. Valorarme mucho más.",
+     "x": 0.07,
+     "y": 0.44,
+     "ancho": 0.86,
+     "tam": 38,
+     "giro": -2,
+     "resaltado": "rosa",
+     "color_texto": "blanco"
+    },
+    {
+     "t": "garabato",
+     "forma": "brillo",
+     "x": 0.88,
+     "y": 0.4,
+     "tam": 60,
+     "color": "rosa"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "slug": "2026-12-23-li-love-simon",
+ "laminas": [
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/love-simon/concept-sala.webp",
+   "elementos": [
+    {
+     "t": "nota",
+     "texto": "proyecto de autor · UNAM",
+     "x": 0.32,
+     "y": 0.44,
+     "tam": 54,
+     "giro": -3,
+     "color": "violeta"
+    },
+    {
+     "t": "texto",
+     "texto": "**mi libro de arte**",
+     "fuente": "jost",
+     "peso": 500,
+     "tam": 74,
+     "x": 0.06,
+     "y": 0.58,
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 10,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -2
+    },
+    {
+     "t": "texto",
+     "texto": "**vs. la película**",
+     "fuente": "jost",
+     "peso": 500,
+     "tam": 74,
+     "x": 0.12,
+     "y": "sigue",
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 4,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -2
+    },
+    {
+     "t": "texto",
+     "texto": "Love, Simon · diseño de producción",
+     "fuente": "jost",
+     "peso": 500,
+     "tam": 32,
+     "x": 0.07,
+     "y": "sigue",
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 14,
+     "ancho": 0.86,
+     "align": "left"
+    }
+   ]
+  }
+ ]
+}

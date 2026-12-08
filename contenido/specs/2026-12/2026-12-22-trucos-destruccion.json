@@ -1,0 +1,330 @@
+{
+ "slug": "2026-12-22-trucos-destruccion",
+ "laminas": [
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/mecaigoderisa-peru-2026/IMG_9684.webp",
+   "oscurecer": 0.8,
+   "degradado": "abajo",
+   "elementos": [
+    {
+     "t": "texto",
+     "texto": "los trucos",
+     "fuente": "jost",
+     "peso": 300,
+     "tam": 110,
+     "x": 0.05,
+     "y": 0.54,
+     "color": "blanco",
+     "separacion": 0,
+     "ancho": 0.95,
+     "interlineado": 0.9
+    },
+    {
+     "t": "texto",
+     "texto": "detrás de un set",
+     "fuente": "jost",
+     "peso": 300,
+     "tam": 104,
+     "x": 0.18,
+     "y": "sigue",
+     "color": "blanco",
+     "separacion": -20,
+     "ancho": 0.95,
+     "interlineado": 0.9
+    },
+    {
+     "t": "texto",
+     "texto": "que se destruye",
+     "fuente": "jost",
+     "peso": 600,
+     "tam": 104,
+     "x": 0.05,
+     "y": "sigue",
+     "color": "blanco",
+     "separacion": -20,
+     "ancho": 0.95,
+     "interlineado": 0.9
+    },
+    {
+     "t": "texto",
+     "texto": "en vivo",
+     "fuente": "jost",
+     "peso": 300,
+     "tam": 104,
+     "x": 0.3,
+     "y": "sigue",
+     "color": "blanco",
+     "separacion": -20,
+     "ancho": 0.95,
+     "interlineado": 0.9
+    },
+    {
+     "t": "columnas",
+     "items": [
+      "*15 minutos*\nal aire",
+      "Me Caigo\nde Risa",
+      "*guárdalo*\npara después"
+     ],
+     "y": 0.9,
+     "tam": 36,
+     "color": "blanco"
+    }
+   ]
+  },
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/mecaigoderisa-peru-2026/IMG_20260528_132543.webp",
+   "degradado": "arriba",
+   "elementos": [
+    {
+     "t": "texto",
+     "texto": "**01**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 70,
+     "x": 0.06,
+     "y": 0.04,
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 10,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -4
+    },
+    {
+     "t": "texto",
+     "texto": "**Todo se decide**\n**en la reunión**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 84,
+     "x": 0.06,
+     "y": "sigue",
+     "color": "blanco",
+     "align": "left",
+     "ancho": 0.88,
+     "interlineado": 0.95,
+     "separacion": 8
+    },
+    {
+     "t": "texto",
+     "texto": "Leíamos los guiones de la semana con anticipación. Los guionistas deciden qué se rompe; yo pregunto qué mueble, en qué momento y cuánto tiene que aguantar antes de caer.",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 33,
+     "x": 0.06,
+     "y": "sigue",
+     "ancho": 0.86,
+     "align": "left",
+     "color": "blanco",
+     "separacion": 10
+    }
+   ]
+  },
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/mecaigoderisa-peru-2026/IMG_20260602_092114.webp",
+   "degradado": "abajo",
+   "elementos": [
+    {
+     "t": "texto",
+     "texto": "**02**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 70,
+     "x": 0.72,
+     "y": 0.6,
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 10,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -4
+    },
+    {
+     "t": "texto",
+     "texto": "**Muebles con**\n**truco**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 92,
+     "x": 0.06,
+     "y": 0.66,
+     "color": "blanco",
+     "align": "left",
+     "ancho": 0.88,
+     "interlineado": 0.95,
+     "separacion": 0
+    },
+    {
+     "t": "texto",
+     "texto": "¿Abren el repostero y les cae pintura? ¿Del microondas sale humo? Ese mueble se diseña con su ranura desde el plano, coordinado con el encargado de efectos.",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 33,
+     "x": 0.06,
+     "y": "sigue",
+     "ancho": 0.88,
+     "align": "left",
+     "color": "blanco",
+     "separacion": 10
+    }
+   ]
+  },
+  {
+   "fondo": "violeta",
+   "elementos": [
+    {
+     "t": "nota",
+     "texto": "03 · lo que escondía la rampa",
+     "x": 0.08,
+     "y": 0.1,
+     "tam": 64,
+     "giro": -4,
+     "color": "blanco"
+    },
+    {
+     "t": "texto",
+     "texto": "**Ranuras para**\n**los efectos**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 96,
+     "x": 0.07,
+     "y": "sigue",
+     "color": "blanco",
+     "align": "left",
+     "ancho": 0.88,
+     "interlineado": 0.95,
+     "separacion": 6
+    },
+    {
+     "t": "notas",
+     "texto": "En el escenario inclinado dejábamos ranuras abiertas para la máquina de espuma, la de humo, la de puaj y la manguera de agua. El diseño y el efecto se piensan juntos.",
+     "x": 0.07,
+     "y": 0.44,
+     "ancho": 0.86,
+     "tam": 38,
+     "giro": -2,
+     "resaltado": "rosa",
+     "color_texto": "blanco"
+    },
+    {
+     "t": "garabato",
+     "forma": "brillo",
+     "x": 0.88,
+     "y": 0.4,
+     "tam": 60,
+     "color": "rosa"
+    }
+   ]
+  },
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/mecaigoderisa-peru-2026/IMG_3106.webp",
+   "degradado": "abajo",
+   "elementos": [
+    {
+     "t": "texto",
+     "texto": "**04**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 70,
+     "x": 0.72,
+     "y": 0.6,
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 10,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -4
+    },
+    {
+     "t": "texto",
+     "texto": "**No les contábamos**\n**todo**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 84,
+     "x": 0.06,
+     "y": 0.68,
+     "color": "blanco",
+     "align": "left",
+     "ancho": 0.88,
+     "interlineado": 0.95,
+     "separacion": 0
+    },
+    {
+     "t": "texto",
+     "texto": "Al elenco solo le decíamos por dónde salían los efectos. Si sabían todo, no iban a reaccionar igual de natural. Mi única indicación: agárrense de aquí.",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 33,
+     "x": 0.06,
+     "y": "sigue",
+     "ancho": 0.88,
+     "align": "left",
+     "color": "blanco",
+     "separacion": 10
+    }
+   ]
+  },
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/mecaigoderisa-peru-2026/IMG_9556.webp",
+   "oscurecer": 0.45,
+   "elementos": [
+    {
+     "t": "garabato",
+     "forma": "destello",
+     "x": 0.84,
+     "y": 0.2,
+     "tam": 44,
+     "color": "rosa"
+    },
+    {
+     "t": "garabato",
+     "forma": "destello",
+     "x": 0.12,
+     "y": 0.84,
+     "tam": 40,
+     "color": "rosa"
+    },
+    {
+     "t": "texto",
+     "texto": "Ojos más\nabiertos",
+     "fuente": "jost",
+     "peso": 500,
+     "tam": 120,
+     "x": 0.05,
+     "y": 0.3,
+     "color": "blanco",
+     "align": "center",
+     "ancho": 0.9,
+     "separacion": 0,
+     "interlineado": 0.92
+    },
+    {
+     "t": "texto",
+     "texto": "después de un __susto__,\ncuidamos cada detalle.",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 76,
+     "x": 0.05,
+     "y": "sigue",
+     "color": "blanco",
+     "align": "center",
+     "ancho": 0.9,
+     "separacion": 20,
+     "interlineado": 1.05
+    },
+    {
+     "t": "texto",
+     "texto": "menos efectos resbalosos, la puerta de abajo abierta hacia los colchones y una soga para agarrarse.",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 40,
+     "x": 0.05,
+     "y": "sigue",
+     "color": "blanco",
+     "align": "center",
+     "ancho": 0.9,
+     "separacion": 40,
+     "interlineado": 0.95
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,369 @@
+{
+ "slug": "2026-12-26-diseno-pelicula",
+ "laminas": [
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/love-simon/concept-sala.webp",
+   "degradado": "claro-arriba",
+   "elementos": [
+    {
+     "t": "texto",
+     "texto": "cómo empiezo",
+     "fuente": "jost",
+     "peso": 450,
+     "tam": 104,
+     "x": 0.05,
+     "y": 0.05,
+     "color": "violeta",
+     "separacion": 0,
+     "ancho": 0.95,
+     "interlineado": 0.9
+    },
+    {
+     "t": "texto",
+     "texto": "el diseño de",
+     "fuente": "jost",
+     "peso": 450,
+     "tam": 104,
+     "x": 0.2,
+     "y": "sigue",
+     "color": "violeta",
+     "separacion": -20,
+     "ancho": 0.95,
+     "interlineado": 0.9
+    },
+    {
+     "t": "texto",
+     "texto": "una película",
+     "fuente": "jost",
+     "peso": 650,
+     "tam": 116,
+     "x": 0.05,
+     "y": "sigue",
+     "color": "violeta",
+     "separacion": -20,
+     "ancho": 0.95,
+     "interlineado": 0.9
+    },
+    {
+     "t": "columnas",
+     "items": [
+      "*proyectos*\nde autor",
+      "especialidad\nUNAM",
+      "*guárdalo*\npara después"
+     ],
+     "y": 0.89,
+     "tam": 36,
+     "color": "violeta"
+    }
+   ]
+  },
+  {
+   "fondo": "violeta",
+   "elementos": [
+    {
+     "t": "nota",
+     "texto": "01 · el guion",
+     "x": 0.08,
+     "y": 0.1,
+     "tam": 64,
+     "giro": -4,
+     "color": "blanco"
+    },
+    {
+     "t": "texto",
+     "texto": "**Primero se lee,**\n**luego se marca**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 96,
+     "x": 0.07,
+     "y": "sigue",
+     "color": "blanco",
+     "align": "left",
+     "ancho": 0.88,
+     "interlineado": 0.95,
+     "separacion": 6
+    },
+    {
+     "t": "notas",
+     "texto": "Leo el guion completo y lo marco por categorías: props, utilería, personajes. Es un trabajo arduo, pero ahí está todo lo que la historia necesita.",
+     "x": 0.07,
+     "y": 0.44,
+     "ancho": 0.86,
+     "tam": 38,
+     "giro": -2,
+     "resaltado": "rosa",
+     "color_texto": "blanco"
+    },
+    {
+     "t": "garabato",
+     "forma": "brillo",
+     "x": 0.88,
+     "y": 0.4,
+     "tam": 60,
+     "color": "rosa"
+    }
+   ]
+  },
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/viejamoralidad/planos-escenografia-dorm-alberto-nathaly-habich.png",
+   "elementos": [
+    {
+     "t": "texto",
+     "texto": "**02 · Desglosar todo**",
+     "fuente": "jost",
+     "peso": 500,
+     "tam": 54,
+     "x": 0.05,
+     "y": 0.03,
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 10,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -2
+    },
+    {
+     "t": "nota",
+     "texto": "las molduras,\nuna por una",
+     "x": 0.33,
+     "y": 0.47,
+     "tam": 54,
+     "giro": -4,
+     "color": "violeta"
+    },
+    {
+     "t": "flecha",
+     "desde": [
+      0.33,
+      0.52
+     ],
+     "hasta": [
+      0.22,
+      0.6
+     ],
+     "color": "violeta"
+    },
+    {
+     "t": "texto",
+     "texto": "Cada objeto, cada muro, cada detalle anotado.",
+     "fuente": "jost",
+     "peso": 500,
+     "tam": 30,
+     "x": 0.06,
+     "y": 0.88,
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 10,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": 2
+    },
+    {
+     "t": "texto",
+     "texto": "Si no está en el desglose, se te pierde.",
+     "fuente": "jost",
+     "peso": 500,
+     "tam": 30,
+     "x": 0.06,
+     "y": "sigue",
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 2,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": 2
+    }
+   ]
+  },
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/viejamoralidad/2-set.webp",
+   "elementos": [
+    {
+     "t": "texto",
+     "texto": "**03 · Todo cuenta la historia**",
+     "fuente": "jost",
+     "peso": 500,
+     "tam": 52,
+     "x": 0.04,
+     "y": 0.04,
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 10,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -3
+    },
+    {
+     "t": "texto",
+     "texto": "El color, la época, cada mueble: todo tiene",
+     "fuente": "jost",
+     "peso": 500,
+     "tam": 30,
+     "x": 0.05,
+     "y": 0.78,
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 10,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": 2
+    },
+    {
+     "t": "texto",
+     "texto": "que hacer que el espectador sienta que vivió",
+     "fuente": "jost",
+     "peso": 500,
+     "tam": 30,
+     "x": 0.05,
+     "y": "sigue",
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 2,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": 2
+    },
+    {
+     "t": "texto",
+     "texto": "en otro mundo que tú le creaste.",
+     "fuente": "jost",
+     "peso": 500,
+     "tam": 30,
+     "x": 0.05,
+     "y": "sigue",
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 2,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": 2
+    }
+   ]
+  },
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/love-simon/love-simon-sala-cocina.webp",
+   "elementos": [
+    {
+     "t": "texto",
+     "texto": "**04**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 70,
+     "x": 0.06,
+     "y": 0.04,
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 10,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -4
+    },
+    {
+     "t": "texto",
+     "texto": "**La prueba final**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 84,
+     "x": 0.06,
+     "y": "sigue",
+     "color": "violeta",
+     "align": "left",
+     "ancho": 0.88,
+     "interlineado": 0.95,
+     "separacion": 8
+    },
+    {
+     "t": "texto",
+     "texto": "Al terminar Love, Simon comparé mi libro de arte con la película: estaba muy cerca de lo que pensó su diseñador de producción.",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 34,
+     "x": 0.06,
+     "y": "sigue",
+     "ancho": 0.62,
+     "align": "left",
+     "color": "violeta",
+     "separacion": 10
+    },
+    {
+     "t": "nota",
+     "texto": "la casa completa",
+     "x": 0.08,
+     "y": 0.8,
+     "tam": 58,
+     "giro": -4,
+     "color": "violeta"
+    },
+    {
+     "t": "flecha",
+     "desde": [
+      0.24,
+      0.78
+     ],
+     "hasta": [
+      0.38,
+      0.65
+     ],
+     "color": "violeta"
+    }
+   ]
+  },
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/love-simon/moodboard.webp",
+   "elementos": [
+    {
+     "t": "papel",
+     "estilo": "cinta",
+     "x": 0.18,
+     "y": 0.3,
+     "ancho": 0.64,
+     "alto": 0.46,
+     "giro": -2,
+     "color": "blanco"
+    },
+    {
+     "t": "texto",
+     "texto": "felices fiestas",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 96,
+     "x": 0.25,
+     "y": 0.4,
+     "color": "rosa",
+     "align": "left",
+     "ancho": 0.86,
+     "separacion": 0,
+     "interlineado": 0.95
+    },
+    {
+     "t": "texto",
+     "texto": "**desde mi**\n**mesa de**\n**dibujo**",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 92,
+     "x": 0.25,
+     "y": "sigue",
+     "color": "violeta",
+     "align": "left",
+     "ancho": 0.86,
+     "separacion": -6,
+     "interlineado": 0.95
+    },
+    {
+     "t": "texto",
+     "texto": "@nathalyhabich",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 30,
+     "x": 0.25,
+     "y": 0.71,
+     "color": "violeta",
+     "align": "center",
+     "ancho": 0.5,
+     "separacion": 0,
+     "interlineado": 0.95
+    }
+   ]
+  }
+ ]
+}
