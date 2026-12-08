@@ -97,8 +97,8 @@ g("2026-12-30-tres-anos", [
    P("Descubrí que podía dirigir un equipo grande, y que había gente que confiaba en mí más que yo misma.", 0.06, "sigue", 34, 0.86, sep=10)]},
  {"foto": M+"IMG_20260518_175512.webp", "elementos": [
    S("**2026**", 0.66, 0.05, 80, giro=6), S("**Una máquina de diseñar**", 0.04, 0.5, 56, giro=-16),
-   {"t": "notas", "texto": "Diseñar sets todos los días fue un entrenamiento de creatividad que nunca imaginé. Me estresaba horrible, y me encantó.", "x": 0.07, "y": 0.72, "ancho": 0.86, "tam": 32, "giro": 2, "resaltado": "rosa", "color_texto": "blanco"}]},
- FOTO_OSCURA(M+"IMG_1501.webp", "Créete\nantes", "no esperes que otros\nte __validen__.", "si volviera a empezar, eso cambiaría."),
+   {"t": "notas", "texto": "Diseñar un set nuevo cada día fue un entrenamiento de creatividad que nunca imaginé. Y me confirmó cuánto me apasiona crear algo nuevo siempre.", "x": 0.07, "y": 0.72, "ancho": 0.86, "tam": 32, "giro": 2, "resaltado": "rosa", "color_texto": "blanco"}]},
+ FOTO_OSCURA(M+"IMG_1501.webp", "Lo que haría\ndistinto", "creer en mí\n__desde el comienzo__.", "habría llegado más rápido a donde estoy hoy."),
  CINTA(M+"IMG_20260625_171844.webp", "gracias", ["por mirar", "el proceso", "este año"]),
 ])
 

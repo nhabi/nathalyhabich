@@ -196,7 +196,7 @@
     },
     {
      "t": "notas",
-     "texto": "Diseñar sets todos los días fue un entrenamiento de creatividad que nunca imaginé. Me estresaba horrible, y me encantó.",
+     "texto": "Diseñar un set nuevo cada día fue un entrenamiento de creatividad que nunca imaginé. Y me confirmó cuánto me apasiona crear algo nuevo siempre.",
      "x": 0.07,
      "y": 0.72,
      "ancho": 0.86,
@@ -229,7 +229,7 @@
     },
     {
      "t": "texto",
-     "texto": "Créete\nantes",
+     "texto": "Lo que haría\ndistinto",
      "fuente": "jost",
      "peso": 500,
      "tam": 120,
@@ -243,7 +243,7 @@
     },
     {
      "t": "texto",
-     "texto": "no esperes que otros\nte __validen__.",
+     "texto": "creer en mí\n__desde el comienzo__.",
      "fuente": "jost",
      "peso": 400,
      "tam": 76,
@@ -257,7 +257,7 @@
     },
     {
      "t": "texto",
-     "texto": "si volviera a empezar, eso cambiaría.",
+     "texto": "habría llegado más rápido a donde estoy hoy.",
      "fuente": "jost",
      "peso": 400,
      "tam": 40,
