@@ -1,0 +1,360 @@
+{
+ "slug": "2026-12-17-libreta-al-set",
+ "laminas": [
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/pgl-wallachia-season-1/5.webp",
+   "desenfoque": 3,
+   "elementos": [
+    {
+     "t": "papel",
+     "estilo": "carpeta",
+     "x": 0.1,
+     "y": 0.4,
+     "ancho": 0.8,
+     "alto": 0.36,
+     "color": "violeta",
+     "pestanas": [
+      "libreta",
+      "moodboard",
+      "diseño"
+     ]
+    },
+    {
+     "t": "texto",
+     "texto": "¿CÓMO EMPIEZO\nUN SET?",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 70,
+     "x": 0.15,
+     "y": 0.46,
+     "color": "blanco",
+     "align": "left",
+     "ancho": 0.6,
+     "separacion": 0,
+     "interlineado": 0.95
+    },
+    {
+     "t": "burbuja",
+     "texto": "de la libreta al set",
+     "x": 0.5,
+     "y": 0.27,
+     "tam": 36,
+     "giro": -8,
+     "cola": 0.2,
+     "color": "blanco",
+     "color_texto": "violeta",
+     "fuente": "script",
+     "italic": false
+    },
+    {
+     "t": "texto",
+     "texto": "DESLIZA  →",
+     "fuente": "jost",
+     "peso": 600,
+     "tam": 30,
+     "x": 0.62,
+     "y": 0.68,
+     "caja": "rosa",
+     "color": "blanco",
+     "separacion": 10,
+     "ancho": 0.86,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "fondo": "violeta",
+   "elementos": [
+    {
+     "t": "nota",
+     "texto": "01 · la libreta",
+     "x": 0.08,
+     "y": 0.1,
+     "tam": 64,
+     "giro": -4,
+     "color": "blanco"
+    },
+    {
+     "t": "texto",
+     "texto": "**Todo empieza**\n**en papel**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 96,
+     "x": 0.07,
+     "y": "sigue",
+     "color": "blanco",
+     "align": "left",
+     "ancho": 0.88,
+     "interlineado": 0.95,
+     "separacion": 6
+    },
+    {
+     "t": "notas",
+     "texto": "En la primera reunión anoto todo: lo que escucho, las medidas, un dibujo básico de alturas y las ideas que se me van ocurriendo. Libreta y lapicero, siempre.",
+     "x": 0.07,
+     "y": 0.44,
+     "ancho": 0.86,
+     "tam": 38,
+     "giro": -2,
+     "resaltado": "rosa",
+     "color_texto": "blanco"
+    },
+    {
+     "t": "garabato",
+     "forma": "brillo",
+     "x": 0.88,
+     "y": 0.4,
+     "tam": 60,
+     "color": "rosa"
+    }
+   ]
+  },
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/viejamoralidad/1-moodboard-nathaly-vieja-moralidad.webp",
+   "degradado": "abajo",
+   "elementos": [
+    {
+     "t": "texto",
+     "texto": "**02**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 70,
+     "x": 0.06,
+     "y": 0.64,
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 10,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -4
+    },
+    {
+     "t": "texto",
+     "texto": "**El moodboard**\n**define el mundo**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 84,
+     "x": 0.06,
+     "y": "sigue",
+     "color": "blanco",
+     "align": "left",
+     "ancho": 0.88,
+     "interlineado": 0.95,
+     "separacion": 8
+    },
+    {
+     "t": "texto",
+     "texto": "Temática, concepto, emociones y adónde quiere llegar el proyecto. Si esto no está claro, nada de lo que viene después lo va a estar.",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 33,
+     "x": 0.06,
+     "y": "sigue",
+     "ancho": 0.86,
+     "align": "left",
+     "color": "blanco",
+     "separacion": 10
+    }
+   ]
+  },
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/mecaigoderisa-peru-2026/IMG_20260715_200023.webp",
+   "degradado": "arriba",
+   "elementos": [
+    {
+     "t": "texto",
+     "texto": "**03**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 70,
+     "x": 0.06,
+     "y": 0.04,
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 10,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -4
+    },
+    {
+     "t": "texto",
+     "texto": "**Tele, streaming**\n**o evento**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 84,
+     "x": 0.06,
+     "y": "sigue",
+     "color": "blanco",
+     "align": "left",
+     "ancho": 0.88,
+     "interlineado": 0.95,
+     "separacion": 8
+    },
+    {
+     "t": "texto",
+     "texto": "En la tele, la luz y el espacio tienen que hablar el mismo idioma. En un podcast donde todos están sentados no necesitas tanto movimiento. Me Caigo era teatral: otra mecánica.",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 32,
+     "x": 0.06,
+     "y": "sigue",
+     "ancho": 0.86,
+     "align": "left",
+     "color": "blanco",
+     "separacion": 10
+    }
+   ]
+  },
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/esl-one-birmingham-2024/1.webp",
+   "degradado": "abajo",
+   "elementos": [
+    {
+     "t": "texto",
+     "texto": "**04**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 70,
+     "x": 0.06,
+     "y": 0.62,
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 10,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -4
+    },
+    {
+     "t": "texto",
+     "texto": "**El objetivo manda**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 84,
+     "x": 0.06,
+     "y": "sigue",
+     "color": "blanco",
+     "align": "left",
+     "ancho": 0.88,
+     "interlineado": 0.95,
+     "separacion": 8
+    },
+    {
+     "t": "texto",
+     "texto": "¿A qué público le habla? ¿Qué personalidad tiene? Si hay manual de marca, el set va de la mano con él. Si no, lo defino yo con el equipo.",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 33,
+     "x": 0.06,
+     "y": "sigue",
+     "ancho": 0.86,
+     "align": "left",
+     "color": "blanco",
+     "separacion": 10
+    }
+   ]
+  },
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/pgl-wallachia-season-1/34.webp",
+   "elementos": [
+    {
+     "t": "texto",
+     "texto": "**05**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 70,
+     "x": 0.06,
+     "y": 0.03,
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 10,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -4
+    },
+    {
+     "t": "texto",
+     "texto": "**Del boceto al 3D**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 70,
+     "x": 0.06,
+     "y": "sigue",
+     "color": "violeta",
+     "align": "left",
+     "ancho": 0.5,
+     "interlineado": 0.95,
+     "separacion": 6
+    },
+    {
+     "t": "nota",
+     "texto": "cada medida, al centímetro",
+     "x": 0.4,
+     "y": 0.89,
+     "tam": 52,
+     "giro": -3,
+     "color": "violeta"
+    },
+    {
+     "t": "flecha",
+     "desde": [
+      0.5,
+      0.88
+     ],
+     "hasta": [
+      0.6,
+      0.72
+     ],
+     "color": "violeta"
+    }
+   ]
+  },
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/pgl-wallachia-season-1/35.webp",
+   "degradado": "abajo",
+   "elementos": [
+    {
+     "t": "texto",
+     "texto": "**06**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 70,
+     "x": 0.06,
+     "y": 0.62,
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 10,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -4
+    },
+    {
+     "t": "texto",
+     "texto": "**Sin presupuesto**\n**no hay diseño**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 84,
+     "x": 0.06,
+     "y": "sigue",
+     "color": "blanco",
+     "align": "left",
+     "ancho": 0.88,
+     "interlineado": 0.95,
+     "separacion": 8
+    },
+    {
+     "t": "texto",
+     "texto": "Necesito al menos un rango. Si no, termino diseñando algo hermoso que nadie puede construir.",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 34,
+     "x": 0.06,
+     "y": "sigue",
+     "ancho": 0.86,
+     "align": "left",
+     "color": "blanco",
+     "separacion": 10
+    }
+   ]
+  }
+ ]
+}

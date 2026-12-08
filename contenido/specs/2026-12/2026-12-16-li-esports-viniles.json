@@ -1,0 +1,55 @@
+{
+ "slug": "2026-12-16-li-esports-viniles",
+ "laminas": [
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/pgl-wallachia-season-1/Wallachia1-poster.webp",
+   "oscurecer": 0.45,
+   "elementos": [
+    {
+     "t": "garabato",
+     "forma": "destello",
+     "x": 0.84,
+     "y": 0.2,
+     "tam": 44,
+     "color": "rosa"
+    },
+    {
+     "t": "garabato",
+     "forma": "destello",
+     "x": 0.12,
+     "y": 0.84,
+     "tam": 40,
+     "color": "rosa"
+    },
+    {
+     "t": "texto",
+     "texto": "Ser genérico\ntambién\nsale caro",
+     "fuente": "jost",
+     "peso": 500,
+     "tam": 120,
+     "x": 0.05,
+     "y": 0.3,
+     "color": "blanco",
+     "align": "center",
+     "ancho": 0.9,
+     "separacion": 0,
+     "interlineado": 0.92
+    },
+    {
+     "t": "texto",
+     "texto": "un set plano te deja\n__en el montón__.",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 76,
+     "x": 0.05,
+     "y": "sigue",
+     "color": "blanco",
+     "align": "center",
+     "ancho": 0.9,
+     "separacion": 20,
+     "interlineado": 1.05
+    }
+   ]
+  }
+ ]
+}

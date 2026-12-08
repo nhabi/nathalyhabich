@@ -1,0 +1,467 @@
+{
+ "slug": "2026-12-19-manual-de-marca",
+ "laminas": [
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/betboom-dacha/2.webp",
+   "elementos": [
+    {
+     "t": "papel",
+     "estilo": "cinta",
+     "x": 0.18,
+     "y": 0.3,
+     "ancho": 0.64,
+     "alto": 0.46,
+     "giro": -2,
+     "color": "blanco"
+    },
+    {
+     "t": "texto",
+     "texto": "lo que tomo",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 96,
+     "x": 0.25,
+     "y": 0.4,
+     "color": "rosa",
+     "align": "left",
+     "ancho": 0.86,
+     "separacion": 0,
+     "interlineado": 0.95
+    },
+    {
+     "t": "texto",
+     "texto": "**y lo que dejo**\n**del manual**\n**de marca**",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 92,
+     "x": 0.25,
+     "y": "sigue",
+     "color": "violeta",
+     "align": "left",
+     "ancho": 0.86,
+     "separacion": -6,
+     "interlineado": 0.95
+    },
+    {
+     "t": "texto",
+     "texto": "@nathalyhabich",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 30,
+     "x": 0.25,
+     "y": 0.71,
+     "color": "violeta",
+     "align": "center",
+     "ancho": 0.5,
+     "separacion": 0,
+     "interlineado": 0.95
+    }
+   ]
+  },
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/pgl-major-copenhagen-2024/11.webp",
+   "degradado": "arriba",
+   "elementos": [
+    {
+     "t": "texto",
+     "texto": "**01**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 70,
+     "x": 0.06,
+     "y": 0.04,
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 10,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -4
+    },
+    {
+     "t": "texto",
+     "texto": "**Tomo paleta,**\n**texturas y luz**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 80,
+     "x": 0.06,
+     "y": "sigue",
+     "color": "blanco",
+     "align": "left",
+     "ancho": 0.88,
+     "interlineado": 0.95,
+     "separacion": 8
+    },
+    {
+     "t": "texto",
+     "texto": "Colores, logo y key art, sí. Pero lo que más me sirve",
+     "fuente": "jost",
+     "peso": 500,
+     "tam": 30,
+     "x": 0.05,
+     "y": 0.84,
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 10,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -2
+    },
+    {
+     "t": "texto",
+     "texto": "es lo que no se ve a primera vista: sus texturas",
+     "fuente": "jost",
+     "peso": 500,
+     "tam": 30,
+     "x": 0.05,
+     "y": "sigue",
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 2,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -2
+    },
+    {
+     "t": "texto",
+     "texto": "y las emociones que transmite la marca.",
+     "fuente": "jost",
+     "peso": 500,
+     "tam": 30,
+     "x": 0.05,
+     "y": "sigue",
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 2,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -2
+    }
+   ]
+  },
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/dreamleague-season-22/1.webp",
+   "desenfoque": 9,
+   "oscurecer": 0.45,
+   "elementos": [
+    {
+     "t": "texto",
+     "texto": "**02**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 70,
+     "x": 0.06,
+     "y": 0.06,
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 10,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -4
+    },
+    {
+     "t": "texto",
+     "texto": "**¿Y si no me**\n**mandan nada?**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 92,
+     "x": 0.06,
+     "y": "sigue",
+     "color": "blanco",
+     "align": "left",
+     "ancho": 0.88,
+     "interlineado": 0.95,
+     "separacion": 8
+    },
+    {
+     "t": "texto",
+     "texto": "Busco referencias y me pregunto qué tiene que sentir el espectador y en qué mundo quiere estar. De ahí salen la paleta, las texturas y la luz.",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 36,
+     "x": 0.06,
+     "y": "sigue",
+     "ancho": 0.86,
+     "align": "left",
+     "color": "blanco",
+     "separacion": 14
+    },
+    {
+     "t": "garabato",
+     "forma": "brillo",
+     "x": 0.86,
+     "y": 0.06,
+     "tam": 60,
+     "color": "rosa"
+    }
+   ]
+  },
+  {
+   "fondo": "blanco",
+   "grano": 0.04,
+   "elementos": [
+    {
+     "t": "texto",
+     "texto": "03 · lo literal",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 74,
+     "x": 0.09,
+     "y": 0.08,
+     "color": "violeta",
+     "align": "left",
+     "ancho": 0.86,
+     "separacion": 0,
+     "interlineado": 0.95
+    },
+    {
+     "t": "texto",
+     "texto": "**se queda fuera**",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 74,
+     "x": 0.09,
+     "y": "sigue",
+     "color": "blanco",
+     "align": "left",
+     "ancho": 0.86,
+     "separacion": 6,
+     "interlineado": 0.95,
+     "caja": "violeta"
+    },
+    {
+     "t": "papel",
+     "estilo": "ficha",
+     "x": 0.16,
+     "y": 0.36,
+     "ancho": 0.68,
+     "alto": 0.27,
+     "giro": 3,
+     "color": "blanco",
+     "kraft": "rosa"
+    },
+    {
+     "t": "texto",
+     "texto": "*Si en el manual hay un pajarito, no pongo el pajarito tal cual.*",
+     "fuente": "bitter",
+     "peso": 400,
+     "tam": 42,
+     "x": 0.27,
+     "y": 0.425,
+     "ancho": 0.52,
+     "color": "violeta",
+     "interlineado": 1.25
+    },
+    {
+     "t": "texto",
+     "texto": "y si el cliente lo pide,",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 54,
+     "x": 0.3,
+     "y": 0.74,
+     "color": "violeta",
+     "align": "right",
+     "ancho": 0.62,
+     "separacion": 4,
+     "interlineado": 0.95
+    },
+    {
+     "t": "texto",
+     "texto": "lo adapto,",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 54,
+     "x": 0.3,
+     "y": "sigue",
+     "color": "violeta",
+     "align": "right",
+     "ancho": 0.62,
+     "separacion": 4,
+     "interlineado": 0.95
+    },
+    {
+     "t": "texto",
+     "texto": "**sin copiar y pegar**.",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 54,
+     "x": 0.3,
+     "y": "sigue",
+     "color": "rosa",
+     "align": "right",
+     "ancho": 0.62,
+     "separacion": 4,
+     "interlineado": 0.95
+    }
+   ]
+  },
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/betboom-dacha/front1.webp",
+   "elementos": [
+    {
+     "t": "texto",
+     "texto": "**04**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 70,
+     "x": 0.06,
+     "y": 0.03,
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 10,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -4
+    },
+    {
+     "t": "texto",
+     "texto": "**La decisión que**\n**cambió el set**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 60,
+     "x": 0.22,
+     "y": 0.02,
+     "color": "violeta",
+     "align": "left",
+     "ancho": 0.7,
+     "interlineado": 0.95,
+     "separacion": 0
+    },
+    {
+     "t": "garabato",
+     "forma": "circulo",
+     "x": 0.37,
+     "y": 0.32,
+     "tam": 60,
+     "color": "violeta",
+     "rx": 0.16,
+     "ry": 0.11,
+     "ancho": 6
+    },
+    {
+     "t": "nota",
+     "texto": "cortamos el drywall",
+     "x": 0.05,
+     "y": 0.84,
+     "tam": 58,
+     "giro": -3,
+     "color": "violeta"
+    },
+    {
+     "t": "flecha",
+     "desde": [
+      0.22,
+      0.83
+     ],
+     "hasta": [
+      0.28,
+      0.46
+     ],
+     "color": "violeta"
+    },
+    {
+     "t": "texto",
+     "texto": "Esas paredes se iban a reutilizar.",
+     "fuente": "jost",
+     "peso": 500,
+     "tam": 30,
+     "x": 0.5,
+     "y": 0.62,
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 10,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -2
+    },
+    {
+     "t": "texto",
+     "texto": "Las cortamos para que algo",
+     "fuente": "jost",
+     "peso": 500,
+     "tam": 30,
+     "x": 0.5,
+     "y": "sigue",
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 2,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -2
+    },
+    {
+     "t": "texto",
+     "texto": "pareciera entrar al cuarto.",
+     "fuente": "jost",
+     "peso": 500,
+     "tam": 30,
+     "x": 0.5,
+     "y": "sigue",
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 2,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -2
+    },
+    {
+     "t": "texto",
+     "texto": "**Fue la mejor decisión.**",
+     "fuente": "jost",
+     "peso": 500,
+     "tam": 30,
+     "x": 0.5,
+     "y": "sigue",
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 2,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -2
+    }
+   ]
+  },
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/pgl-wallachia-season-1/Wallachia1-poster.webp",
+   "degradado": "abajo",
+   "elementos": [
+    {
+     "t": "burbuja",
+     "texto": "medieval y moderno a la vez",
+     "x": 0.3,
+     "y": 0.06,
+     "tam": 36,
+     "giro": 4,
+     "cola": 0.4,
+     "color": "violeta",
+     "color_texto": "blanco",
+     "fuente": "jost",
+     "italic": true
+    },
+    {
+     "t": "texto",
+     "texto": "**Un mundo propio,**\n**no un stand**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 84,
+     "x": 0.06,
+     "y": 0.7,
+     "color": "blanco",
+     "align": "left",
+     "ancho": 0.88,
+     "interlineado": 0.95,
+     "separacion": 0
+    },
+    {
+     "t": "nota",
+     "texto": "guárdalo si diseñas para marcas",
+     "x": 0.06,
+     "y": "sigue",
+     "tam": 52,
+     "giro": -2,
+     "color": "blanco"
+    }
+   ]
+  }
+ ]
+}

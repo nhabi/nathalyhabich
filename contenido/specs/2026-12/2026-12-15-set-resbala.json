@@ -1,0 +1,427 @@
+{
+ "slug": "2026-12-15-set-resbala",
+ "laminas": [
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/mecaigoderisa-peru-2026/IMG_4804.webp",
+   "oscurecer": 0.8,
+   "degradado": "abajo",
+   "elementos": [
+    {
+     "t": "texto",
+     "texto": "cómo diseño",
+     "fuente": "jost",
+     "peso": 300,
+     "tam": 104,
+     "x": 0.05,
+     "y": 0.56,
+     "color": "blanco",
+     "separacion": 0,
+     "ancho": 0.95,
+     "interlineado": 0.9
+    },
+    {
+     "t": "texto",
+     "texto": "un set donde",
+     "fuente": "jost",
+     "peso": 300,
+     "tam": 104,
+     "x": 0.2,
+     "y": "sigue",
+     "color": "blanco",
+     "separacion": -20,
+     "ancho": 0.95,
+     "interlineado": 0.9
+    },
+    {
+     "t": "texto",
+     "texto": "todos se resbalan",
+     "fuente": "jost",
+     "peso": 600,
+     "tam": 100,
+     "x": 0.05,
+     "y": "sigue",
+     "color": "blanco",
+     "separacion": -20,
+     "ancho": 0.95,
+     "interlineado": 0.9
+    },
+    {
+     "t": "columnas",
+     "items": [
+      "*escenario*\ninclinado",
+      "Me Caigo\nde Risa",
+      "*guárdalo*\npara después"
+     ],
+     "y": 0.89,
+     "tam": 36,
+     "color": "blanco"
+    }
+   ]
+  },
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/mecaigoderisa-peru-2026/IMG_20260716_090042.webp",
+   "degradado": "abajo",
+   "elementos": [
+    {
+     "t": "nota",
+     "texto": "parece madera,\nes foam",
+     "x": 0.56,
+     "y": 0.06,
+     "tam": 60,
+     "giro": -6,
+     "color": "auto"
+    },
+    {
+     "t": "flecha",
+     "desde": [
+      0.62,
+      0.17
+     ],
+     "hasta": [
+      0.5,
+      0.3
+     ],
+     "color": "auto"
+    },
+    {
+     "t": "texto",
+     "texto": "**01**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 70,
+     "x": 0.06,
+     "y": 0.62,
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 10,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -4
+    },
+    {
+     "t": "texto",
+     "texto": "**Nada que corte,**\n**nada que pese**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 84,
+     "x": 0.06,
+     "y": "sigue",
+     "color": "blanco",
+     "align": "left",
+     "ancho": 0.88,
+     "interlineado": 0.95,
+     "separacion": 8
+    },
+    {
+     "t": "texto",
+     "texto": "Ni vidrio, ni metal, ni clavos. Todo en foam, para que si algo cae o alguien se agarra, nadie salga lastimado.",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 34,
+     "x": 0.06,
+     "y": "sigue",
+     "ancho": 0.86,
+     "align": "left",
+     "color": "blanco",
+     "separacion": 10
+    }
+   ]
+  },
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/mecaigoderisa-peru-2026/IMG_20260625_171844.webp",
+   "oscurecer": 0.6,
+   "degradado": "arriba",
+   "elementos": [
+    {
+     "t": "texto",
+     "texto": "**02**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 70,
+     "x": 0.06,
+     "y": 0.04,
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 10,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -4
+    },
+    {
+     "t": "texto",
+     "texto": "**El guion decide**\n**dónde va el sofá**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 84,
+     "x": 0.06,
+     "y": "sigue",
+     "color": "blanco",
+     "align": "left",
+     "ancho": 0.88,
+     "interlineado": 0.95,
+     "separacion": 8
+    },
+    {
+     "t": "texto",
+     "texto": "Había tres entradas: arriba, al centro y abajo. Si alguien entraba por arriba y tenía que sentarse, el sofá iba arriba. Fijarlo en plena rampa era casi un parto.",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 33,
+     "x": 0.06,
+     "y": "sigue",
+     "ancho": 0.86,
+     "align": "left",
+     "color": "blanco",
+     "separacion": 10
+    },
+    {
+     "t": "garabato",
+     "forma": "rayas",
+     "x": 0.86,
+     "y": 0.62,
+     "tam": 60,
+     "color": "auto"
+    }
+   ]
+  },
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/mecaigoderisa-peru-2026/IMG_20260518_093411.webp",
+   "degradado": "abajo",
+   "elementos": [
+    {
+     "t": "texto",
+     "texto": "**03**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 70,
+     "x": 0.72,
+     "y": 0.6,
+     "caja": "violeta",
+     "color": "blanco",
+     "separacion": 10,
+     "ancho": 0.86,
+     "align": "left",
+     "giro": -4
+    },
+    {
+     "t": "texto",
+     "texto": "**Pruébalo**\n**un día antes**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 92,
+     "x": 0.06,
+     "y": 0.68,
+     "color": "blanco",
+     "align": "left",
+     "ancho": 0.88,
+     "interlineado": 0.95,
+     "separacion": 0
+    },
+    {
+     "t": "texto",
+     "texto": "Cada mueble nuevo lo probábamos con montaje la víspera: ¿se pueden sentar?, ¿aguanta? Si no funcionaba, se cambiaba por algo más seguro.",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 34,
+     "x": 0.06,
+     "y": "sigue",
+     "ancho": 0.86,
+     "align": "left",
+     "color": "blanco",
+     "separacion": 10
+    }
+   ]
+  },
+  {
+   "fondo": "blanco",
+   "grano": 0.04,
+   "elementos": [
+    {
+     "t": "texto",
+     "texto": "04 · la sala",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 74,
+     "x": 0.09,
+     "y": 0.08,
+     "color": "violeta",
+     "align": "left",
+     "ancho": 0.86,
+     "separacion": 0,
+     "interlineado": 0.95
+    },
+    {
+     "t": "texto",
+     "texto": "**de embarque**",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 74,
+     "x": 0.09,
+     "y": "sigue",
+     "color": "blanco",
+     "align": "left",
+     "ancho": 0.86,
+     "separacion": 6,
+     "interlineado": 0.95,
+     "caja": "violeta"
+    },
+    {
+     "t": "papel",
+     "estilo": "ficha",
+     "x": 0.16,
+     "y": 0.36,
+     "ancho": 0.68,
+     "alto": 0.27,
+     "giro": 3,
+     "color": "blanco",
+     "kraft": "rosa"
+    },
+    {
+     "t": "texto",
+     "texto": "*Las sillas de metal se veían perfectas, pero no alcanzaba el tiempo para forrarlas. Las cambié por cintas de fila.*",
+     "fuente": "bitter",
+     "peso": 400,
+     "tam": 42,
+     "x": 0.27,
+     "y": 0.425,
+     "ancho": 0.52,
+     "color": "violeta",
+     "interlineado": 1.25
+    },
+    {
+     "t": "texto",
+     "texto": "felizmente: en la grabación",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 54,
+     "x": 0.3,
+     "y": 0.74,
+     "color": "violeta",
+     "align": "right",
+     "ancho": 0.62,
+     "separacion": 4,
+     "interlineado": 0.95
+    },
+    {
+     "t": "texto",
+     "texto": "los chicos se resbalaron",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 54,
+     "x": 0.3,
+     "y": "sigue",
+     "color": "violeta",
+     "align": "right",
+     "ancho": 0.62,
+     "separacion": 4,
+     "interlineado": 0.95
+    },
+    {
+     "t": "texto",
+     "texto": "**un montón**.",
+     "fuente": "jost",
+     "peso": 400,
+     "tam": 54,
+     "x": 0.3,
+     "y": "sigue",
+     "color": "rosa",
+     "align": "right",
+     "ancho": 0.62,
+     "separacion": 4,
+     "interlineado": 0.95
+    }
+   ]
+  },
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/mecaigoderisa-peru-2026/IMG_6169.webp",
+   "desenfoque": 6,
+   "oscurecer": 0.55,
+   "elementos": [
+    {
+     "t": "nota",
+     "texto": "05 · lo más difícil",
+     "x": 0.08,
+     "y": 0.1,
+     "tam": 64,
+     "giro": -4,
+     "color": "blanco"
+    },
+    {
+     "t": "texto",
+     "texto": "**Utilería**\n**que no rompe**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 96,
+     "x": 0.07,
+     "y": "sigue",
+     "color": "blanco",
+     "align": "left",
+     "ancho": 0.88,
+     "interlineado": 0.95,
+     "separacion": 6
+    },
+    {
+     "t": "notas",
+     "texto": "Botellas de cerveza, champán y vino que parezcan de verdad, pero sin vidrio y sin peso. Encontrarlas fue todo un reto creativo.",
+     "x": 0.07,
+     "y": 0.44,
+     "ancho": 0.86,
+     "tam": 38,
+     "giro": -2,
+     "resaltado": "rosa",
+     "color_texto": "blanco"
+    },
+    {
+     "t": "garabato",
+     "forma": "brillo",
+     "x": 0.88,
+     "y": 0.4,
+     "tam": 60,
+     "color": "rosa"
+    }
+   ]
+  },
+  {
+   "foto": "https://raw.githubusercontent.com/nhabi/nathalyhabich/main/images/direccion-de-arte/mecaigoderisa-peru-2026/IMG_6978.webp",
+   "degradado": "abajo",
+   "elementos": [
+    {
+     "t": "burbuja",
+     "texto": "¡agárrense de aquí!",
+     "x": 0.02,
+     "y": 0.12,
+     "tam": 40,
+     "giro": -6,
+     "cola": 0.2,
+     "color": "violeta",
+     "color_texto": "blanco",
+     "fuente": "jost",
+     "italic": true
+    },
+    {
+     "t": "texto",
+     "texto": "**Siempre con el**\n**corazón en la boca**",
+     "fuente": "jost",
+     "peso": 700,
+     "tam": 80,
+     "x": 0.06,
+     "y": 0.7,
+     "color": "blanco",
+     "align": "left",
+     "ancho": 0.88,
+     "interlineado": 0.95,
+     "separacion": 0
+    },
+    {
+     "t": "nota",
+     "texto": "guárdalo si diseñas para tele",
+     "x": 0.06,
+     "y": "sigue",
+     "tam": 54,
+     "giro": -2,
+     "color": "blanco"
+    }
+   ]
+  }
+ ]
+}
