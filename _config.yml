@@ -1,3 +1,10 @@
 baseurl: "" # dominio propio: sin subcarpeta
 url: "https://nathalyhabich.me" # Cambia esto por la URL de tu página
 permalink: /:title/
+
+# La carpeta contenido es la bodega de los agentes: se sirve desde raw.githubusercontent.com, no desde la web.
+# Se excluye para que el sitio no supere el límite de 1 GB de GitHub Pages.
+exclude:
+  - contenido
+  - scripts
+  - README.md

@@ -6,15 +6,15 @@
     <atom:link href="https://nathalyhabich.me/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Cómo se diseña y se produce un set para televisión, streaming, esports y eventos.</description>
     <language>es</language>
-    <lastBuildDate>Thu, 10 Dec 2026 19:25:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 19:56:16 +0000</lastBuildDate>
     <item>
       <title>Un set nuevo cada día: lo que nadie te dice antes de dirigir arte en un programa diario</title>
       <link>https://nathalyhabich.me/blog/primera-semana-direccion-de-arte-programa-diario/</link>
       <guid isPermaLink="true">https://nathalyhabich.me/blog/primera-semana-direccion-de-arte-programa-diario/</guid>
       <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://nathalyhabich.me/contenido/blog/primera-semana-direccion-de-arte-programa-diario-pin.jpg" alt="Un set nuevo cada día: lo que nadie te dice antes de dirigir arte en un programa diario"></p><p>Entré a dirigir arte en Me Caigo de Risa convencida de que me pondría al día en tres días. Me tomó semana y media. Lo que aprendí sobre adaptarse, entender los tiempos de cada uno y ganarse la confianza del equipo en un programa diario.</p>]]></description>
-      <enclosure url="https://nathalyhabich.me/contenido/blog/primera-semana-direccion-de-arte-programa-diario-pin.jpg" type="image/jpeg" length="0"/>
-      <media:content url="https://nathalyhabich.me/contenido/blog/primera-semana-direccion-de-arte-programa-diario-pin.jpg" medium="image"/>
+      <description><![CDATA[<p><img src="https://raw.githubusercontent.com/nhabi/nathalyhabich/main/contenido/blog/primera-semana-direccion-de-arte-programa-diario-pin.jpg" alt="Un set nuevo cada día: lo que nadie te dice antes de dirigir arte en un programa diario"></p><p>Entré a dirigir arte en Me Caigo de Risa convencida de que me pondría al día en tres días. Me tomó semana y media. Lo que aprendí sobre adaptarse, entender los tiempos de cada uno y ganarse la confianza del equipo en un programa diario.</p>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/nhabi/nathalyhabich/main/contenido/blog/primera-semana-direccion-de-arte-programa-diario-pin.jpg" type="image/jpeg" length="0"/>
+      <media:content url="https://raw.githubusercontent.com/nhabi/nathalyhabich/main/contenido/blog/primera-semana-direccion-de-arte-programa-diario-pin.jpg" medium="image"/>
     </item>
   </channel>
 </rss>

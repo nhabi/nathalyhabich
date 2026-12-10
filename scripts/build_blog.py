@@ -22,6 +22,18 @@ import markdown
 
 RAIZ = Path(__file__).resolve().parents[1]
 BASE = "https://nathalyhabich.me"
+# /contenido no se publica en la web (límite de 1 GB de GitHub Pages): sus archivos se sirven desde GitHub.
+RAW = "https://raw.githubusercontent.com/nhabi/nathalyhabich/main"
+
+
+def url_abs(ruta: str) -> str:
+    if ruta.startswith("http"):
+        return ruta
+    return (RAW if ruta.startswith("/contenido/") else BASE) + ruta
+
+
+def fijar_contenido(texto: str) -> str:
+    return texto.replace('src="/contenido/', f'src="{RAW}/contenido/')
 FUENTES = RAIZ / "blog" / "_articulos"
 # Comentarios con Cusdis (cusdis.com). Pega aquí el App ID cuando exista la cuenta; vacío = sin comentarios.
 CUSDIS_APP_ID = ""
@@ -84,7 +96,7 @@ def cabeza(gtag: str, titulo: str, descripcion: str, canonica: str, imagen: str,
   <meta property="og:title" content="{html.escape(titulo)}">
   <meta property="og:description" content="{html.escape(descripcion)}">
   <meta property="og:url" content="{canonica}">
-  <meta property="og:image" content="{BASE}{imagen}">
+  <meta property="og:image" content="{url_abs(imagen)}">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -111,7 +123,7 @@ def bloque_compartir(a: dict, url: str) -> str:
     from urllib.parse import quote
     u = quote(url, safe="")
     t = quote(a["titulo"], safe="")
-    img = quote(BASE + (a.get("pin") or a["portada"]), safe="")
+    img = quote(url_abs(a.get("pin") or a["portada"]), safe="")
     enlaces = [
         ("WhatsApp", f"https://api.whatsapp.com/send?text={t}%20{u}"),
         ("LinkedIn", f"https://www.linkedin.com/sharing/share-offsite/?url={u}"),
@@ -154,7 +166,7 @@ def pagina_articulo(a: dict, gtag: str, enc: str, pie: str) -> str:
         "@type": "BlogPosting",
         "headline": a["titulo"],
         "description": a["descripcion"],
-        "image": BASE + a["portada"],
+        "image": url_abs(a["portada"]),
         "datePublished": a["fecha"],
         "dateModified": a["actualizado"],
         "inLanguage": "es",
@@ -257,15 +269,15 @@ def feed(arts: list[dict]) -> str:
         url = f"{BASE}/blog/{a['slug']}/"
         imagen = a.get("pin") or a["portada"]
         tipo = "image/jpeg" if imagen.lower().endswith((".jpg", ".jpeg")) else "image/webp"
-        cuerpo = f'<p><img src="{BASE}{imagen}" alt="{html.escape(a["titulo"])}"></p><p>{html.escape(a["descripcion"])}</p>'
+        cuerpo = f'<p><img src="{url_abs(imagen)}" alt="{html.escape(a["titulo"])}"></p><p>{html.escape(a["descripcion"])}</p>'
         items.append(f"""    <item>
       <title>{html.escape(a['titulo'])}</title>
       <link>{url}</link>
       <guid isPermaLink="true">{url}</guid>
       <pubDate>{format_datetime(a['fecha_dt'])}</pubDate>
       <description><![CDATA[{cuerpo}]]></description>
-      <enclosure url="{BASE}{imagen}" type="{tipo}" length="0"/>
-      <media:content url="{BASE}{imagen}" medium="image"/>
+      <enclosure url="{url_abs(imagen)}" type="{tipo}" length="0"/>
+      <media:content url="{url_abs(imagen)}" medium="image"/>
     </item>""")
     return f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
@@ -353,9 +365,9 @@ def main() -> None:
     for a in arts:
         carpeta = RAIZ / "blog" / a["slug"]
         carpeta.mkdir(parents=True, exist_ok=True)
-        (carpeta / "index.html").write_text(pagina_articulo(a, gtag, enc, pie), encoding="utf-8")
+        (carpeta / "index.html").write_text(fijar_contenido(pagina_articulo(a, gtag, enc, pie)), encoding="utf-8")
         imagen_pin(a)
-    (RAIZ / "blog" / "index.html").write_text(pagina_indice(arts, gtag, enc, pie), encoding="utf-8")
+    (RAIZ / "blog" / "index.html").write_text(fijar_contenido(pagina_indice(arts, gtag, enc, pie)), encoding="utf-8")
     (RAIZ / "blog" / "feed.xml").write_text(feed(arts), encoding="utf-8")
     actualizar_sitemap(arts)
     print(f"Blog generado: {len(arts)} artículo(s).")
