@@ -23,6 +23,9 @@ import markdown
 RAIZ = Path(__file__).resolve().parents[1]
 BASE = "https://nathalyhabich.me"
 FUENTES = RAIZ / "blog" / "_articulos"
+# Comentarios con Cusdis (cusdis.com). Pega aquí el App ID cuando exista la cuenta; vacío = sin comentarios.
+CUSDIS_APP_ID = ""
+
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
          "septiembre", "octubre", "noviembre", "diciembre"]
 
@@ -94,6 +97,56 @@ def cabeza(gtag: str, titulo: str, descripcion: str, canonica: str, imagen: str,
 """
 
 
+def etiquetas(a: dict) -> list[str]:
+    return [e.strip() for e in a.get("etiquetas", "").split(",") if e.strip()]
+
+
+def slug_tema(t: str) -> str:
+    import unicodedata
+    t = unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", "-", t).strip("-")
+
+
+def bloque_compartir(a: dict, url: str) -> str:
+    from urllib.parse import quote
+    u = quote(url, safe="")
+    t = quote(a["titulo"], safe="")
+    img = quote(BASE + (a.get("pin") or a["portada"]), safe="")
+    enlaces = [
+        ("WhatsApp", f"https://api.whatsapp.com/send?text={t}%20{u}"),
+        ("LinkedIn", f"https://www.linkedin.com/sharing/share-offsite/?url={u}"),
+        ("Pinterest", f"https://www.pinterest.com/pin/create/button/?url={u}&media={img}&description={t}"),
+        ("Facebook", f"https://www.facebook.com/sharer/sharer.php?u={u}"),
+        ("X", f"https://twitter.com/intent/tweet?url={u}&text={t}"),
+    ]
+    botones = "".join(f'<a class="blog-compartir__boton" href="{h}" target="_blank" rel="noopener">{n}</a>' for n, h in enlaces)
+    return f"""<div class="blog-compartir">
+          <span class="blog-compartir__titulo">Compártelo</span>
+          {botones}<button class="blog-compartir__boton" type="button" data-copiar="{url}">Copiar enlace</button>
+        </div>"""
+
+
+SCRIPT_COMPARTIR = """<script>
+document.querySelectorAll('[data-copiar]').forEach(function(b){b.addEventListener('click',function(){
+  var u=b.getAttribute('data-copiar');
+  if(navigator.share){navigator.share({title:document.title,url:u}).catch(function(){});return;}
+  if(navigator.clipboard){navigator.clipboard.writeText(u).then(function(){b.textContent='¡Enlace copiado!';setTimeout(function(){b.textContent='Copiar enlace'},2000)});}
+});});
+</script>"""
+
+
+def bloque_comentarios(a: dict, url: str) -> str:
+    if not CUSDIS_APP_ID:
+        return ""
+    return f"""<section class="blog-comentarios">
+          <h2>Comentarios</h2>
+          <p>¿Te pasó algo parecido en un set? Cuéntamelo aquí. Los comentarios se publican después de revisarlos.</p>
+          <div id="cusdis_thread" data-host="https://cusdis.com" data-app-id="{CUSDIS_APP_ID}" data-page-id="{a['slug']}" data-page-url="{url}" data-page-title="{html.escape(a['titulo'])}" data-theme="light"></div>
+          <script async defer src="https://cusdis.com/js/cusdis.es.js"></script>
+          <script async defer src="https://cusdis.com/js/widget/lang/es.js"></script>
+        </section>"""
+
+
 def pagina_articulo(a: dict, gtag: str, enc: str, pie: str) -> str:
     url = f"{BASE}/blog/{a['slug']}/"
     ld = {
@@ -105,13 +158,17 @@ def pagina_articulo(a: dict, gtag: str, enc: str, pie: str) -> str:
         "datePublished": a["fecha"],
         "dateModified": a["actualizado"],
         "inLanguage": "es",
+        "keywords": ", ".join(etiquetas(a)),
         "mainEntityOfPage": url,
         "author": {"@type": "Person", "name": "Nathaly Habich",
                    "jobTitle": "Directora de arte y diseñadora de producción",
                    "url": f"{BASE}/studio/"},
         "publisher": {"@type": "Organization", "name": "Nathaly Habich Studio", "url": BASE},
     }
-    extra = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>'
+    tags_meta = "".join(f'<meta property="article:tag" content="{html.escape(e)}">' for e in etiquetas(a))
+    extra = (f'<meta name="keywords" content="{html.escape(", ".join(etiquetas(a)))}">'
+             f'<meta property="article:published_time" content="{a["fecha"]}">{tags_meta}'
+             f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>')
     actualizado = ""
     if a["actualizado"] != a["fecha"]:
         actualizado = f" · Actualizado el {fecha_larga(a['actualizado'])}"
@@ -130,10 +187,13 @@ def pagina_articulo(a: dict, gtag: str, enc: str, pie: str) -> str:
         <div class="blog-cuerpo">
 {a['cuerpo_html']}
         </div>
+        <ul class="blog-temas" aria-label="Temas">{"".join(f'<li><a href="/blog/?tema={slug_tema(e)}">{html.escape(e)}</a></li>' for e in etiquetas(a))}</ul>
+        {bloque_compartir(a, url)}
         <aside class="blog-firma">
           <img src="/nh1.webp" alt="Nathaly Habich" width="96" height="96" loading="lazy">
           <p><strong>Nathaly Habich</strong> es arquitecta de interiores y directora de arte. Diseña sets, estudios y espacios para cámara: televisión, streaming, esports y experiencias de marca, desde Lima para todo el Perú. <a href="/studio/">Conoce el estudio</a>.</p>
         </aside>
+        {bloque_comentarios(a, url)}
         <p class="blog-volver"><a class="boton" href="/blog/">Más artículos</a></p>
       </div>
     </article>
@@ -142,6 +202,7 @@ def pagina_articulo(a: dict, gtag: str, enc: str, pie: str) -> str:
   {pie}
 
   <script src="/js/nh.js" defer></script>
+  {SCRIPT_COMPARTIR}
 </body>
 </html>
 """
@@ -151,7 +212,8 @@ def pagina_indice(arts: list[dict], gtag: str, enc: str, pie: str) -> str:
     desc = "Blog de Nathaly Habich: cómo se diseña y se produce un set para televisión, streaming, esports y eventos, contado desde adentro."
     tarjetas = []
     for a in arts:
-        tarjetas.append(f"""        <li class="blog-tarjeta">
+        temas = " ".join(slug_tema(e) for e in etiquetas(a))
+        tarjetas.append(f"""        <li class="blog-tarjeta" data-temas="{temas}">
           <a href="/blog/{a['slug']}/">
             <img src="{a['portada']}" alt="{html.escape(a['portada_alt'])}" loading="lazy" decoding="async">
             <span class="blog-tarjeta__fecha">{html.escape(a.get('antetitulo') or fecha_larga(a['fecha']))}</span>
@@ -167,6 +229,7 @@ def pagina_indice(arts: list[dict], gtag: str, enc: str, pie: str) -> str:
       <div class="contenedor">
         <h1 class="titulo-barra"><strong>Blog</strong><span>Diseño para cámara</span></h1>
         <p class="blog-intro">Lo que aprendo diseñando sets, estudios y escenarios para televisión, streaming, esports y marcas, contado desde adentro.</p>
+        <p class="blog-filtro" hidden>Mostrando artículos sobre <strong></strong> · <a href="/blog/">ver todos</a></p>
         <ul class="blog-lista">
 {lista}
         </ul>
@@ -177,6 +240,11 @@ def pagina_indice(arts: list[dict], gtag: str, enc: str, pie: str) -> str:
   {pie}
 
   <script src="/js/nh.js" defer></script>
+  <script>
+  (function(){{var t=new URLSearchParams(location.search).get('tema');if(!t)return;
+  var n=0;document.querySelectorAll('.blog-tarjeta').forEach(function(li){{var ok=(' '+li.dataset.temas+' ').indexOf(' '+t+' ')>-1;li.hidden=!ok;if(ok)n++;}});
+  var f=document.querySelector('.blog-filtro');f.hidden=false;f.querySelector('strong').textContent=t.replace(/-/g,' ');}})();
+  </script>
 </body>
 </html>
 """

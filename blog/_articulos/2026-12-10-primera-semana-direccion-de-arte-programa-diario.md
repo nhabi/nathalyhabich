@@ -10,7 +10,7 @@ portada: /images/direccion-de-arte/mecaigoderisa-peru-2026/IMG_1390.webp
 portada_alt: Set de cine de Me Caigo de Risa Perú sobre el escenario inclinado, con actores bajando la escalera
 portada_credito: Set de cine de Me Caigo de Risa Perú. Dirección de arte: Nathaly Habich.
 pin: /contenido/blog/primera-semana-direccion-de-arte-programa-diario-pin.jpg
-etiquetas: dirección de arte, televisión, programa diario, Me Caigo de Risa
+etiquetas: dirección de arte, diseño de producción, escenografía para televisión, programa diario, trabajo en equipo, Me Caigo de Risa, Perú
 ---
 
 En Me Caigo de Risa el escenario está inclinado y nada dura más de un día. Cada set se construye en 48 horas, se graba y se destruye en vivo en quince minutos. A la mañana siguiente tiene que haber otro: un bosque, un mercado, un tren a La Punta, un cuarto lleno de juguetes. Así llegamos a más de 65 escenografías, una nueva cada día.
@@ -65,7 +65,7 @@ Y la confianza no se pide, se gana. En mi caso fue con compromiso: quedándome h
 
 Tuve la suerte de llegar a un equipo muy bueno. Me ayudaron siempre, en cada set, y hoy son grandes amigos. Por eso, si tuviera que resumir lo que aprendí, diría que dirigir arte en un programa diario no es imponer un ritmo: es encontrarlo juntos.
 
-<blockquote class="blog-cita">La confianza no se pide, se gana quedándote cuando el set se levanta.</blockquote>
+<blockquote class="blog-cita">La confianza no se pide: se gana demostrando tu compromiso con acciones, no con palabras.</blockquote>
 
 <figure class="blog-galeria">
   <img src="/contenido/2026-12/2026-12-23-mcdr-dump-05.jpg" alt="Set de juguetes de Me Caigo de Risa con letras gigantes" loading="lazy">

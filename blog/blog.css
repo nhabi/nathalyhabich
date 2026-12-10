@@ -53,3 +53,14 @@
 .blog-firma p { margin: 0; font-size: 15px; line-height: 1.6; }
 .blog-firma a { color: var(--color-magenta); }
 .blog-volver { margin-top: var(--s-7); text-align: center; }
+.blog-temas { list-style: none; padding: 0; margin: var(--s-8) 0 var(--s-5); display: flex; flex-wrap: wrap; gap: var(--s-2); }
+.blog-temas a { display: inline-block; padding: 6px 14px; border: 1px solid var(--color-morado); border-radius: 999px; font-size: 13px; color: var(--color-morado); text-decoration: none; }
+.blog-temas a:hover { background: var(--color-magenta); border-color: var(--color-magenta); color: var(--color-blanco); }
+.blog-compartir { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-2); margin: 0 0 var(--s-5); }
+.blog-compartir__titulo { font-family: var(--font-titulos); font-weight: 700; font-size: 14px; letter-spacing: .14em; text-transform: uppercase; margin-right: var(--s-2); }
+.blog-compartir__boton { display: inline-block; padding: 8px 16px; background: var(--color-morado); color: var(--color-blanco); border: 0; border-radius: 999px; font: 500 13px var(--font-texto); text-decoration: none; cursor: pointer; }
+.blog-compartir__boton:hover, .blog-compartir__boton:focus-visible { background: var(--color-magenta); color: var(--color-blanco); }
+.blog-comentarios { margin-top: var(--s-8); }
+.blog-comentarios h2 { font-family: var(--font-titulos); font-weight: 700; font-size: 24px; margin: 0 0 var(--s-3); }
+.blog-filtro { margin: 0 0 var(--s-5); font-size: 15px; }
+.blog-filtro a { color: var(--color-magenta); }

@@ -55,8 +55,9 @@
       <div class="contenedor">
         <h1 class="titulo-barra"><strong>Blog</strong><span>Diseño para cámara</span></h1>
         <p class="blog-intro">Lo que aprendo diseñando sets, estudios y escenarios para televisión, streaming, esports y marcas, contado desde adentro.</p>
+        <p class="blog-filtro" hidden>Mostrando artículos sobre <strong></strong> · <a href="/blog/">ver todos</a></p>
         <ul class="blog-lista">
-        <li class="blog-tarjeta">
+        <li class="blog-tarjeta" data-temas="direccion-de-arte diseno-de-produccion escenografia-para-television programa-diario trabajo-en-equipo me-caigo-de-risa peru">
           <a href="/blog/primera-semana-direccion-de-arte-programa-diario/">
             <img src="/images/direccion-de-arte/mecaigoderisa-peru-2026/IMG_1390.webp" alt="Set de cine de Me Caigo de Risa Perú sobre el escenario inclinado, con actores bajando la escalera" loading="lazy" decoding="async">
             <span class="blog-tarjeta__fecha">Diario de set · Me Caigo de Risa Perú</span>
@@ -86,5 +87,10 @@
   <!-- /nh:whatsapp -->
 
   <script src="/js/nh.js" defer></script>
+  <script>
+  (function(){var t=new URLSearchParams(location.search).get('tema');if(!t)return;
+  var n=0;document.querySelectorAll('.blog-tarjeta').forEach(function(li){var ok=(' '+li.dataset.temas+' ').indexOf(' '+t+' ')>-1;li.hidden=!ok;if(ok)n++;});
+  var f=document.querySelector('.blog-filtro');f.hidden=false;f.querySelector('strong').textContent=t.replace(/-/g,' ');})();
+  </script>
 </body>
 </html>
