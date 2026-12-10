@@ -120,11 +120,12 @@ def pagina_articulo(a: dict, gtag: str, enc: str, pie: str) -> str:
   <main>
     <article class="seccion blog-articulo">
       <div class="contenedor">
-        <p class="blog-migas"><a href="/blog/">Blog</a> <span aria-hidden="true">/</span> {fecha_larga(a['fecha'])}</p>
+        <p class="blog-migas"><a href="/blog/">Blog</a> <span aria-hidden="true">/</span> {html.escape(a.get('antetitulo') or fecha_larga(a['fecha']))}</p>
         <h1 class="blog-titulo">{html.escape(a['titulo'])}</h1>
-        <p class="blog-autora">Por <a href="/studio/">Nathaly Habich</a>, directora de arte y diseñadora de producción{actualizado}</p>
+        {('<p class="blog-bajada">' + html.escape(a['bajada']) + '</p>') if a.get('bajada') else ''}
+        <p class="blog-autora">Por <a href="/studio/">Nathaly Habich</a>, directora de arte y diseñadora de producción · {fecha_larga(a['fecha'])}{actualizado}</p>
       </div>
-      <figure class="blog-portada contenedor"><img src="{a['portada']}" alt="{html.escape(a['portada_alt'])}" decoding="async"></figure>
+      <figure class="blog-portada"><img src="{a['portada']}" alt="{html.escape(a['portada_alt'])}" decoding="async">{('<figcaption>' + html.escape(a['portada_credito']) + '</figcaption>') if a.get('portada_credito') else ''}</figure>
       <div class="contenedor">
         <div class="blog-cuerpo">
 {a['cuerpo_html']}
@@ -153,9 +154,9 @@ def pagina_indice(arts: list[dict], gtag: str, enc: str, pie: str) -> str:
         tarjetas.append(f"""        <li class="blog-tarjeta">
           <a href="/blog/{a['slug']}/">
             <img src="{a['portada']}" alt="{html.escape(a['portada_alt'])}" loading="lazy" decoding="async">
-            <span class="blog-tarjeta__fecha">{fecha_larga(a['fecha'])}</span>
+            <span class="blog-tarjeta__fecha">{html.escape(a.get('antetitulo') or fecha_larga(a['fecha']))}</span>
             <span class="blog-tarjeta__titulo">{html.escape(a['titulo'])}</span>
-            <span class="blog-tarjeta__resumen">{html.escape(a['descripcion'])}</span>
+            <span class="blog-tarjeta__resumen">{html.escape(a.get('bajada') or a['descripcion'])}</span>
           </a>
         </li>""")
     lista = "\n".join(tarjetas) or '        <li class="blog-vacio">Muy pronto, el primer artículo.</li>'
