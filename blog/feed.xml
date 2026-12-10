@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Blog de Nathaly Habich · Diseño para cámara</title>
+    <link>https://nathalyhabich.me/blog/</link>
+    <atom:link href="https://nathalyhabich.me/blog/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Cómo se diseña y se produce un set para televisión, streaming, esports y eventos.</description>
+    <language>es</language>
+    <lastBuildDate>Thu, 10 Dec 2026 18:59:01 +0000</lastBuildDate>
+    <item>
+      <title>Tu primera semana dirigiendo arte en un programa diario: lo que aprendí en Me Caigo de Risa</title>
+      <link>https://nathalyhabich.me/blog/primera-semana-direccion-de-arte-programa-diario/</link>
+      <guid isPermaLink="true">https://nathalyhabich.me/blog/primera-semana-direccion-de-arte-programa-diario/</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://nathalyhabich.me/contenido/blog/primera-semana-direccion-de-arte-programa-diario-pin.jpg" alt="Tu primera semana dirigiendo arte en un programa diario: lo que aprendí en Me Caigo de Risa"></p><p>Qué preguntar el primer día, el error que cometí al entrar y por qué no hay que tomarse nada personal. Lo que aprendí al empezar como directora de arte de Me Caigo de Risa Perú.</p>]]></description>
+      <enclosure url="https://nathalyhabich.me/contenido/blog/primera-semana-direccion-de-arte-programa-diario-pin.jpg" type="image/jpeg" length="0"/>
+      <media:content url="https://nathalyhabich.me/contenido/blog/primera-semana-direccion-de-arte-programa-diario-pin.jpg" medium="image"/>
+    </item>
+  </channel>
+</rss>
