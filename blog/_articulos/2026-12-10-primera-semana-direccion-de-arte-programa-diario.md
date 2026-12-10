@@ -5,7 +5,7 @@ bajada: Más de 65 escenografías, construidas en 48 horas y destruidas en vivo 
 slug: primera-semana-direccion-de-arte-programa-diario
 fecha: 2026-12-10
 actualizado: 2026-12-10
-descripcion: Entré a dirigir arte en Me Caigo de Risa convencida de que me pondría al día en tres días. Me tomó semana y media. Lo que aprendí sobre adaptarse, preguntar y no tomarse nada personal en un programa diario.
+descripcion: Entré a dirigir arte en Me Caigo de Risa convencida de que me pondría al día en tres días. Me tomó semana y media. Lo que aprendí sobre adaptarse, entender los tiempos de cada uno y ganarse la confianza del equipo en un programa diario.
 portada: /images/direccion-de-arte/mecaigoderisa-peru-2026/IMG_1390.webp
 portada_alt: Set de cine de Me Caigo de Risa Perú sobre el escenario inclinado, con actores bajando la escalera
 portada_credito: Set de cine de Me Caigo de Risa Perú. Dirección de arte: Nathaly Habich.
@@ -52,16 +52,20 @@ Quién me va a apoyar, quién compra, quién construye, cuánto tiempo hay para 
 
 Aun así, aunque te lo expliquen todo, el primer día no vas a procesarlo todo. Lo entiendes de verdad cuando ya estás diseñando y ves cómo el proyecto pasa a planos, a construcción y a montaje. Con esa prueba y error se van encontrando los tiempos más cortos y efectivos para que el programa salga cada día.
 
-## Nada de esto es personal
+## La confianza se gana en el montaje
 
-Hay una trampa en la que es fácil caer cuando llegas como la nueva cabeza de arte: sentir que no te apoyan o que no te hacen caso. En mi caso, el equipo venía de trabajar sin directora de arte. Así como yo tenía que adaptarme a ellos, ellos tenían que adaptarse a mí.
+La adaptación no era solo mía: era de todos. El equipo venía trabajando a su manera, sin una directora de arte, y de pronto llegaba alguien nueva con otra forma de hacer las cosas. Yo tenía que entender sus tiempos y lo que necesitaba cada uno; ellos, los míos. Saber quién esperaba qué, en qué momento y con qué consigna fue, en realidad, el corazón de esa primera semana.
 
 <figure class="blog-uno">
-  <img src="/contenido/2026-12/2026-12-10-primera-semana-05.jpg" alt="Lámina: no te lo tomes personal, sobre el set del mercado" loading="lazy">
-  <figcaption>El set del mercado. Detrás de cada demora casi siempre hay una cadena de aprobaciones.</figcaption>
+  <img src="/images/direccion-de-arte/mecaigoderisa-peru-2026/IMG_20260518_093411.webp" alt="Set de Me Caigo de Risa listo antes de grabar, con columnas de mármol y luces encendidas" loading="lazy">
+  <figcaption>Un set listo antes de grabar. Detrás de cada uno hay un equipo que lo levantó en 48 horas.</figcaption>
 </figure>
 
-Si algo no se puede, casi nunca es contra ti. Detrás hay un contexto y una cadena completa: alguien esperando una llamada, una aprobación, una compra que no llega. Lo que me funcionó fue sentarme a conversar y preguntar qué estaba pasando: por qué no salían las compras, por qué se demoraba la construcción. Si quien construye se atrasa, no lo hace para perjudicarte. Entender el porqué es el primer paso para resolverlo juntos.
+Y la confianza no se pide, se gana. En mi caso fue con compromiso: quedándome hasta tarde diseñando y supervisando el montaje, estando ahí mientras cada set se levantaba. Eso dice más que cualquier presentación el primer día.
+
+Tuve la suerte de llegar a un equipo muy bueno. Me ayudaron siempre, en cada set, y hoy son grandes amigos. Por eso, si tuviera que resumir lo que aprendí, diría que dirigir arte en un programa diario no es imponer un ritmo: es encontrarlo juntos.
+
+<blockquote class="blog-cita">La confianza no se pide, se gana quedándote cuando el set se levanta.</blockquote>
 
 <figure class="blog-galeria">
   <img src="/contenido/2026-12/2026-12-23-mcdr-dump-05.jpg" alt="Set de juguetes de Me Caigo de Risa con letras gigantes" loading="lazy">
@@ -73,6 +77,6 @@ Si algo no se puede, casi nunca es contra ti. Detrás hay un contexto y una cade
 
 ## Lo que me llevé
 
-Semana y media después, el escenario seguía inclinado y los sets seguían durando un día. Lo que había cambiado era cómo trabajaba yo: ya sabía a quién preguntar, cuánto tiempo tenía de verdad y que, cuando algo se demoraba, había una razón detrás.
+Semana y media después, el escenario seguía inclinado y los sets seguían durando un día. Lo que había cambiado era cómo trabajábamos: ya sabía a quién preguntar, cuánto tiempo tenía de verdad y qué necesitaba cada uno para que el set estuviera listo a tiempo.
 
 Si estás por entrar a un programa diario, pide esa semana. La vas a necesitar. Y si produces uno y buscas dirección de arte que aguante ese ritmo, [conversemos](/contacto/).
